@@ -823,5 +823,29 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 </footer>
 
 </div>
+<style>
+.io .wait{opacity:0}
+.io .reveal.go{animation:rise .8s ease-out both}
+.io .reveal-l.go{animation:fromleft .8s ease-out both}
+.io .reveal-r.go{animation:fromright .8s ease-out both}
+.io .label.go::after{animation:grow .8s ease-out both}
+</style>
+<script>
+/* Secours pour les navigateurs sans animations au défilement (Safari, Firefox) */
+(function(){
+if(!window.CSS||CSS.supports('animation-timeline: view()'))return;
+if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+document.documentElement.classList.add('io');
+var seen=new IntersectionObserver(function(list){list.forEach(function(e){
+if(e.isIntersecting){e.target.classList.remove('wait');e.target.classList.add('go');seen.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.reveal,.reveal-l,.reveal-r,.label').forEach(function(el){if(!el.classList.contains('label'))el.classList.add('wait');seen.observe(el)});
+var bar=document.querySelector('.progress'),wave=document.querySelector('.wave');
+function onScroll(){var max=document.documentElement.scrollHeight-innerHeight,k=Math.min(1,scrollY/900);
+bar.style.transform='scaleX('+(max>0?scrollY/max:0)+')';
+if(scrollY>0){wave.style.animation='none';wave.style.transform='translateY('+(-40*k)+'px)';wave.style.opacity=1-.85*k}
+else{wave.style.transform='';wave.style.opacity=''}}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+})();
+</script>
 </body>
 </html>
