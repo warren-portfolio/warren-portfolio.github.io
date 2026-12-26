@@ -1,0 +1,827 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Warren Molongo – Portfolio</title>
+<meta name="description" content="Warren Molongo, commercial B2B qui automatise avec l'IA : parcours, projets et compétences.">
+<meta property="og:title" content="Warren Molongo – Portfolio">
+<meta property="og:description" content="Warren Molongo, commercial B2B qui automatise avec l'IA : parcours, projets et compétences.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230E1013'/%3E%3Ctext x='16' y='21' font-family='sans-serif' font-size='13' font-weight='700' text-anchor='middle' fill='%23F0A640'%3EWM%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+:root{--accent:#F0A640}
+html{scroll-behavior:smooth}
+@property --n{syntax:'<integer>';inherits:false;initial-value:0}
+body{margin:0;background:#0E1013;color:#F1EFE9;font-family:Inter,system-ui,sans-serif}
+a{color:inherit}
+h1,h2,h3,p,ul{margin:0}
+ul{padding:0;list-style:none}
+.card{border:1px solid #2A2F36;transition:transform .3s ease,border-color .3s ease}
+.card:hover{border-color:var(--accent);transform:translateY(-5px)}
+.card:active{transform:translateY(-3px)}
+.navlink{text-decoration:none}
+.navlink:hover{color:var(--accent)}
+.btn-main:hover{filter:brightness(1.08)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.band-set{display:flex;flex-wrap:nowrap;flex-shrink:0;gap:12px 48px;padding-right:48px}
+.band-track{display:flex;width:max-content;animation:scrollband 42s linear infinite}
+.band-track:hover{animation-play-state:paused}
+.mega-track{display:flex;width:max-content;animation:scrollband 110s linear infinite reverse}
+.mega-set{display:flex;flex-shrink:0;gap:64px;padding-right:64px;font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:clamp(56px,12vw,140px);line-height:1.05;letter-spacing:-0.02em;color:transparent;-webkit-text-stroke:1.5px #6A6F77;white-space:nowrap}
+.wave{display:flex;align-items:center;justify-content:space-between;gap:6px;height:104px}
+.bar{flex:1;max-width:12px;min-width:3px;height:100%;background:var(--accent);border-radius:4px;transform:scaleY(.12);animation:wave 1.4s ease-in-out infinite;animation-delay:calc(var(--i) * -0.1s)}
+.num{counter-reset:n var(--n);animation:countup 2s cubic-bezier(.2,.7,.2,1) 1.6s both}
+.num::before{content:counter(n)}
+.n5::after{content:" ans"}
+.n260::after{content:" 000 €"}
+.progress{position:fixed;top:0;left:0;right:0;height:4px;background:var(--accent);transform:scaleX(0);transform-origin:0 50%;z-index:20}
+.label::after{content:"";display:block;height:2px;width:96px;margin-top:12px;background:var(--accent);transform-origin:0 50%}
+.btn-main::after{content:"";position:absolute;top:0;bottom:0;left:0;width:36px;background:rgba(255,255,255,.4);transform:translateX(-80px) skewX(-20deg);animation:sheen 3.4s ease-in-out 2s infinite}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes wipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes wave{0%,100%{transform:scaleY(.12)}50%{transform:scaleY(var(--a))}}
+@keyframes scrollband{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes countup{from{--n:0}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes fromleft{from{opacity:0;transform:translateX(-48px)}to{opacity:1;transform:none}}
+@keyframes fromright{from{opacity:0;transform:translateX(48px)}to{opacity:1;transform:none}}
+@keyframes sheen{0%,55%{transform:translateX(-80px) skewX(-20deg)}100%{transform:translateX(320px) skewX(-20deg)}}
+.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.wipe{animation:wipe 1.1s cubic-bezier(.7,0,.2,1) both}
+@supports (animation-timeline: view()){
+.reveal{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 45%}
+.reveal-l{animation:fromleft linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
+.reveal-r{animation:fromright linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
+.label::after{animation:grow linear both;animation-timeline:view();animation-range:entry 10% entry 70%}
+}
+@supports (animation-timeline: scroll()){
+.progress{animation:grow linear both;animation-timeline:scroll(root)}
+}
+[data-motion="calm"] .wave,[data-motion="calm"] .mega{display:none}
+[data-motion="calm"] .wipe,[data-motion="calm"] .num,[data-motion="calm"] .progress,[data-motion="calm"] .label::after,[data-motion="calm"] .reveal-l,[data-motion="calm"] .reveal-r{animation:none}
+[data-motion="calm"] .btn-main::after{display:none}
+.cmd{display:flex;flex-direction:column;gap:10px;padding:22px 26px;background:#161A1F;border:1px solid #2A2F36;border-radius:8px;font-family:'Space Grotesk',Inter,sans-serif}
+.cmd-line{display:inline-block;width:0;max-width:max-content;overflow:hidden;white-space:nowrap;border-right:2px solid var(--accent);font-weight:500;font-size:clamp(15px,3.6vw,20px);animation:typing 3.2s steps(46,end) 2.1s forwards,caret .7s step-end 2.1s 6}
+.cmd-reply{font-size:15px;color:#B4B8BE;animation:rise .8s ease-out 5.6s both}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.apx{display:flex;flex-direction:column;gap:10px;align-items:flex-start;margin:4px 0 14px}
+.apx svg{width:min(100%,300px);height:auto;overflow:visible}
+.d{fill:#ffb938;animation:gather 2.2s cubic-bezier(.2,.7,.2,1) var(--d) both,tw 2.6s ease-in-out var(--t) infinite,tint 15s linear calc(var(--r) * -0.05s) infinite}
+.rg{fill:none;stroke-width:.7;transform-origin:147.2px 101.2px;animation:tint-s 15s linear infinite}
+.rg1{stroke-dasharray:2 6;animation:tint-s 15s linear infinite,turn 40s linear infinite}
+.rg2{stroke-dasharray:14 5 2 5;animation:tint-s 15s linear infinite,turn 60s linear infinite reverse}
+.stg{display:grid;font-family:'Space Grotesk',Inter,sans-serif;font-weight:600;font-size:13px;letter-spacing:.3em}
+.st{grid-area:1/1;opacity:0;animation:stl 15s linear infinite;animation-delay:calc(var(--k) * 2.5s)}
+@keyframes gather{from{transform:translate(var(--sx),var(--sy)) scale(.4)}to{transform:none}}
+@keyframes tw{0%,100%{opacity:.5}50%{opacity:1}}
+@keyframes tint{0%,100%{fill:#c9d3e6}16.6%{fill:#38e1ff}33.3%{fill:#a678ff}50%{fill:#ffb938}66.6%{fill:#4aa3ff}83.3%{fill:#ff8a2b}}
+@keyframes tint-s{0%,100%{stroke:#c9d3e6}16.6%{stroke:#38e1ff}33.3%{stroke:#a678ff}50%{stroke:#ffb938}66.6%{stroke:#4aa3ff}83.3%{stroke:#ff8a2b}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes stl{0%{opacity:0}2%{opacity:1}15%{opacity:1}17%,100%{opacity:0}}
+[data-motion="calm"] .d,[data-motion="calm"] .rg,[data-motion="calm"] .st{animation:none}
+[data-motion="calm"] .rg{stroke:#ffb938}
+[data-motion="calm"] .st:nth-child(4){opacity:1}
+@keyframes typing{from{width:0}to{width:100%}}
+@keyframes caret{50%{border-color:transparent}}
+@keyframes drift{from{transform:translateY(0);opacity:1}to{transform:translateY(-40px);opacity:.15}}
+@supports (animation-timeline: scroll()){
+.wave{animation:drift linear both;animation-timeline:scroll(root);animation-range:0 900px}
+}
+[data-motion="calm"] .cmd-line{animation:none;width:100%;border-right:0}
+[data-motion="calm"] .cmd-reply{animation:none}
+@media (prefers-reduced-motion: reduce){
+.rise,.wipe,.num,.reveal,.reveal-l,.reveal-r,.label::after,.cmd-reply,.wave,.mega-track,.bar{animation:none}
+.cmd-line{animation:none;width:100%;border-right:0}
+.d,.rg,.st{animation:none}
+.rg{stroke:#ffb938}
+.st:nth-child(4){opacity:1}
+.bar{transform:scaleY(var(--a))}
+.progress,.btn-main::after{display:none}
+.band-track{animation:none;display:block;width:auto}
+.band-set{flex-wrap:wrap;padding-right:0}
+.band-dup{display:none}
+.card,.card:hover,.card:active{transition:none;transform:none}
+}
+@media (max-width:640px){.cmd-line{width:auto;max-width:100%;white-space:normal;border-right:0;animation:wipe 3.2s steps(46,end) 2.1s both}}
+</style>
+</head>
+<body>
+<div data-motion="full" style="--accent: #F0A640; background: #0E1013; color: #F1EFE9; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6; overflow-x: clip">
+
+<div class="progress" aria-hidden="true"></div>
+
+<header style="max-width: 1120px; margin: 0 auto; padding: 24px 32px 88px; box-sizing: border-box; display: flex; flex-direction: column">
+<nav aria-label="Navigation principale" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px">
+<p style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: 18px">WM</p>
+<div style="display: flex; flex-wrap: wrap; gap: 0 8px">
+<a class="navlink" href="#parcours" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; font-size: 15px; color: #C4C7CC">Parcours</a>
+<a class="navlink" href="#projets" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; font-size: 15px; color: #C4C7CC">Projets</a>
+<a class="navlink" href="#postes" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; font-size: 15px; color: #C4C7CC">Casquettes</a>
+<a class="navlink" href="#competences" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; font-size: 15px; color: #C4C7CC">Compétences</a>
+</div>
+</nav>
+
+<div style="display: flex; flex-direction: column; gap: 32px; padding-top: 88px">
+<p class="rise" style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent)">Portfolio</p>
+<h1 class="wipe" style="animation-delay: 0.15s; font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: clamp(52px, 11vw, 132px); line-height: 0.98; letter-spacing: -0.03em; text-wrap: balance">Warren Molongo</h1>
+<p class="wipe" style="animation-delay: 0.75s; max-width: 860px; font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 500; font-size: clamp(26px, 4.4vw, 46px); line-height: 1.15; letter-spacing: -0.01em; color: #DAD8D2; text-wrap: balance">Commercial B2B qui automatise avec l'IA.</p>
+<p class="rise" style="animation-delay: 1.1s; max-width: 640px; font-size: clamp(18px, 2.2vw, 20px); color: #B4B8BE; text-wrap: pretty">Cinq ans de vente B2B, dont quatre dans l'énergie, une équipe de 13 personnes à manager, et des outils d'automatisation et d'IA que je développe pour mieux vendre.</p>
+<div class="rise" style="animation-delay: 1.3s; display: flex; flex-wrap: wrap; gap: 16px">
+<a class="btn-main" href="https://www.linkedin.com/in/warren-molongo" style="position: relative; overflow: hidden; display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; background: var(--accent); color: #0E1013; font-weight: 600; text-decoration: none; border-radius: 6px">Voir mon LinkedIn</a>
+<a class="btn-ghost" href="#projets" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border: 1.5px solid #5A5F67; color: #F1EFE9; font-weight: 600; text-decoration: none; border-radius: 6px">Mes projets</a>
+</div>
+</div>
+
+<div class="cmd rise" style="animation-delay: 1.9s; margin-top: 56px; max-width: 760px">
+<p style="font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent)">Aria</p>
+<p class="cmd-line">« Aria, adapte mon CV à un poste commercial. »</p>
+<p class="cmd-reply">Proposition prête. Rien n'est publié sans ta validation.</p>
+</div>
+
+<div class="wave rise" aria-hidden="true" style="animation-delay: 1.5s; margin-top: 56px">
+<span class="bar" style="--i: 0; --a: .55"></span><span class="bar" style="--i: 7; --a: .9"></span><span class="bar" style="--i: 3; --a: .4"></span><span class="bar" style="--i: 12; --a: 1"></span><span class="bar" style="--i: 5; --a: .7"></span><span class="bar" style="--i: 9; --a: .5"></span><span class="bar" style="--i: 1; --a: .85"></span><span class="bar" style="--i: 14; --a: .6"></span><span class="bar" style="--i: 6; --a: 1"></span><span class="bar" style="--i: 11; --a: .45"></span><span class="bar" style="--i: 2; --a: .75"></span><span class="bar" style="--i: 13; --a: .95"></span><span class="bar" style="--i: 8; --a: .5"></span><span class="bar" style="--i: 4; --a: .8"></span><span class="bar" style="--i: 10; --a: .65"></span><span class="bar" style="--i: 15; --a: .9"></span><span class="bar" style="--i: 0; --a: .5"></span><span class="bar" style="--i: 9; --a: .7"></span><span class="bar" style="--i: 5; --a: 1"></span><span class="bar" style="--i: 13; --a: .45"></span><span class="bar" style="--i: 2; --a: .85"></span><span class="bar" style="--i: 11; --a: .6"></span><span class="bar" style="--i: 7; --a: .95"></span><span class="bar" style="--i: 14; --a: .5"></span><span class="bar" style="--i: 3; --a: .75"></span><span class="bar" style="--i: 12; --a: .4"></span><span class="bar" style="--i: 6; --a: .9"></span><span class="bar" style="--i: 10; --a: .65"></span><span class="bar" style="--i: 1; --a: 1"></span><span class="bar" style="--i: 8; --a: .55"></span><span class="bar" style="--i: 4; --a: .8"></span><span class="bar" style="--i: 15; --a: .7"></span>
+</div>
+
+<div class="rise" style="animation-delay: 1.7s; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 32px; margin-top: 48px; padding-top: 40px; border-top: 1px solid #2A2F36">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<p class="num n5" style="--n: 5; font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: 48px; line-height: 1; color: var(--accent)"></p>
+<p style="font-size: 15px; color: #B4B8BE">de vente B2B</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<p class="num" style="--n: 13; font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: 48px; line-height: 1; color: var(--accent)"></p>
+<p style="font-size: 15px; color: #B4B8BE">personnes managées (Tasty Crousty)</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<p class="num n260" style="--n: 260; font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: 48px; line-height: 1; color: var(--accent)"></p>
+<p style="font-size: 15px; color: #B4B8BE">de CA mensuel sur l'activité managée</p>
+</div>
+</div>
+</header>
+
+<div style="overflow: hidden; border-top: 1px solid #2A2F36; border-bottom: 1px solid #2A2F36; padding: 22px 0; background: #12151A">
+<div class="band-track" style="padding-left: 32px">
+<ul class="band-set" style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 20px; color: #DAD8D2">
+<li>Salesforce</li><li>Excel avancé</li><li>Python</li><li>Automatisation IA</li><li>Vente B2B</li><li>Management</li><li>Gestion de projet</li><li>Marketing digital</li><li>E-commerce</li><li>Analytics</li><li>Création de contenu</li>
+</ul>
+<ul class="band-set band-dup" aria-hidden="true" style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 20px; color: #DAD8D2">
+<li>Salesforce</li><li>Excel avancé</li><li>Python</li><li>Automatisation IA</li><li>Vente B2B</li><li>Management</li><li>Gestion de projet</li><li>Marketing digital</li><li>E-commerce</li><li>Analytics</li><li>Création de contenu</li>
+</ul>
+</div>
+</div>
+
+<div class="mega" aria-hidden="true" style="overflow: hidden; padding: 56px 0">
+<div class="mega-track">
+<div class="mega-set"><span>Commercial B2B</span><span>Manager</span><span>Chef de projet</span><span>Marketing digital &amp; e-commerce</span><span>Créateur de contenu vidéo</span><span>IA &amp; automatisation</span></div>
+<div class="mega-set"><span>Commercial B2B</span><span>Manager</span><span>Chef de projet</span><span>Marketing digital &amp; e-commerce</span><span>Créateur de contenu vidéo</span><span>IA &amp; automatisation</span></div>
+</div>
+</div>
+
+<section id="parcours" style="max-width: 1120px; margin: 0 auto; padding: 88px 32px 112px; box-sizing: border-box; display: flex; flex-direction: column; gap: 56px">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 14px">
+<p class="label" style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent)">01 — Parcours</p>
+<h2 style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: clamp(34px, 5vw, 56px); line-height: 1.05; letter-spacing: -0.02em">Du terrain à la gestion d'équipe, puis à la donnée.</h2>
+</div>
+<div style="display: flex; flex-direction: column">
+
+<div class="reveal-l" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 12px 48px; padding: 36px 0; border-top: 1px solid #2A2F36">
+<div style="display: flex; flex-direction: column; gap: 2px">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 24px">ProSwissEnergy SA</h3>
+<p style="font-size: 15px; color: #A9ADB4">2025</p>
+</div>
+<p style="font-weight: 500; font-size: 18px">Chef de projet</p>
+</div>
+
+<div class="reveal-r" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 12px 48px; padding: 36px 0; border-top: 1px solid #2A2F36">
+<div style="display: flex; flex-direction: column; gap: 2px">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 24px">EDF</h3>
+<p style="font-size: 15px; color: #A9ADB4">2022 – 2025</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<p style="font-weight: 500; font-size: 18px">Conseiller commercial senior</p>
+<ul style="display: flex; flex-direction: column; gap: 8px; color: #B4B8BE">
+<li>Gestion d'un portefeuille clients à l'échelle nationale</li>
+<li>Atteinte et dépassement des objectifs commerciaux</li>
+<li>Analyse des besoins et solutions énergétiques adaptées</li>
+<li>Suivi des clients sur Salesforce ; formation Excel avancé (TCD, reporting)</li>
+</ul>
+</div>
+</div>
+
+<div class="reveal-l" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 12px 48px; padding: 36px 0; border-top: 1px solid #2A2F36">
+<div style="display: flex; flex-direction: column; gap: 2px">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 24px">Heart's Consulting</h3>
+<p style="font-size: 15px; color: #A9ADB4">2020 – 2022</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<p style="font-weight: 500; font-size: 18px">Chargé de missions</p>
+<ul style="display: flex; flex-direction: column; gap: 8px; color: #B4B8BE">
+<li>Organisation et conduite de rendez-vous professionnels</li>
+<li>Analyse des besoins et recommandations personnalisées</li>
+<li>Suivi commercial</li>
+</ul>
+</div>
+</div>
+
+<div class="reveal-r" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 12px 48px; padding: 36px 0; border-top: 1px solid #2A2F36; border-bottom: 1px solid #2A2F36">
+<div style="display: flex; flex-direction: column; gap: 2px">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 24px">Tasty Crousty</h3>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<p style="font-weight: 500; font-size: 18px">Manager opérationnel</p>
+<ul style="display: flex; flex-direction: column; gap: 8px; color: #B4B8BE">
+<li>Management d'une équipe de 13 personnes</li>
+<li>Activité à 260 000 € de chiffre d'affaires mensuel</li>
+</ul>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="projets" style="background: #12151A; border-top: 1px solid #2A2F36; border-bottom: 1px solid #2A2F36">
+<div style="max-width: 1120px; margin: 0 auto; padding: 112px 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 56px">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 14px">
+<p class="label" style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent)">02 — Projets</p>
+<h2 style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: clamp(34px, 5vw, 56px); line-height: 1.05; letter-spacing: -0.02em">Ce que je construis en dehors de mes postes.</h2>
+</div>
+
+<article class="card reveal" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 32px 56px; padding: 40px; background: #161A1F; border-radius: 8px">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div class="apx" role="img" aria-label="Logo d'Aria, un ruban en forme de A composé de petits points lumineux">
+<svg viewBox="-6 -6 306.4 214.4" aria-hidden="true" focusable="false"><circle class="rg rg1" cx="147.2" cy="101.2" r="132"/><circle class="rg rg2" cx="147.2" cy="101.2" r="146"/>
+<circle class="d" cx="144.9" cy="11.5" r="1.5" style="--sx:-11.6px;--sy:117.5px;--d:0.91s;--t:0.17s;--r:2"/>
+<circle class="d" cx="149.5" cy="11.5" r="1.8" style="--sx:-49.5px;--sy:78.9px;--d:0.08s;--t:1.22s;--r:2"/>
+<circle class="d" cx="154.1" cy="11.5" r="1.6" style="--sx:44.3px;--sy:102.0px;--d:0.1s;--t:0.22s;--r:2"/>
+<circle class="d" cx="140.3" cy="16.1" r="1.7" style="--sx:-57.8px;--sy:118.3px;--d:0.17s;--t:0.54s;--r:3"/>
+<circle class="d" cx="144.9" cy="16.1" r="1.9" style="--sx:-51.9px;--sy:29.2px;--d:0.81s;--t:0.95s;--r:3"/>
+<circle class="d" cx="149.5" cy="16.1" r="1.9" style="--sx:14.8px;--sy:82.5px;--d:1.2s;--t:0.7s;--r:3"/>
+<circle class="d" cx="154.1" cy="16.1" r="1.9" style="--sx:10.0px;--sy:106.7px;--d:0.43s;--t:1.96s;--r:3"/>
+<circle class="d" cx="158.7" cy="16.1" r="1.7" style="--sx:14.2px;--sy:140.4px;--d:0.89s;--t:0.89s;--r:3"/>
+<circle class="d" cx="135.7" cy="20.7" r="1.5" style="--sx:-7.7px;--sy:74.6px;--d:0.08s;--t:0.49s;--r:4"/>
+<circle class="d" cx="140.3" cy="20.7" r="1.9" style="--sx:-15.3px;--sy:33.1px;--d:0.44s;--t:1.41s;--r:4"/>
+<circle class="d" cx="144.9" cy="20.7" r="1.9" style="--sx:-39.6px;--sy:93.2px;--d:1.11s;--t:1.68s;--r:4"/>
+<circle class="d" cx="149.5" cy="20.7" r="1.9" style="--sx:-0.0px;--sy:141.1px;--d:0.74s;--t:2.1s;--r:4"/>
+<circle class="d" cx="154.1" cy="20.7" r="1.9" style="--sx:-12.4px;--sy:37.9px;--d:1.37s;--t:0.28s;--r:4"/>
+<circle class="d" cx="158.7" cy="20.7" r="1.9" style="--sx:-72.1px;--sy:114.8px;--d:0.21s;--t:1.17s;--r:4"/>
+<circle class="d" cx="135.7" cy="25.3" r="1.9" style="--sx:74.9px;--sy:91.8px;--d:1.07s;--t:1.38s;--r:5"/>
+<circle class="d" cx="140.3" cy="25.3" r="1.9" style="--sx:38.7px;--sy:44.3px;--d:0.97s;--t:1.43s;--r:5"/>
+<circle class="d" cx="144.9" cy="25.3" r="1.9" style="--sx:-45.1px;--sy:49.9px;--d:1.18s;--t:2.27s;--r:5"/>
+<circle class="d" cx="149.5" cy="25.3" r="1.9" style="--sx:-66.6px;--sy:86.5px;--d:0.08s;--t:1.68s;--r:5"/>
+<circle class="d" cx="154.1" cy="25.3" r="1.9" style="--sx:-54.9px;--sy:12.3px;--d:1.15s;--t:0.68s;--r:5"/>
+<circle class="d" cx="158.7" cy="25.3" r="1.9" style="--sx:-60.8px;--sy:118.9px;--d:0.03s;--t:1.11s;--r:5"/>
+<circle class="d" cx="163.3" cy="25.3" r="1.8" style="--sx:-2.6px;--sy:99.7px;--d:0.08s;--t:1.84s;--r:5"/>
+<circle class="d" cx="131.1" cy="29.9" r="1.9" style="--sx:43.5px;--sy:100.2px;--d:0.55s;--t:2.09s;--r:6"/>
+<circle class="d" cx="135.7" cy="29.9" r="1.9" style="--sx:58.4px;--sy:97.3px;--d:0.77s;--t:2.12s;--r:6"/>
+<circle class="d" cx="140.3" cy="29.9" r="1.9" style="--sx:38.2px;--sy:3.9px;--d:0.39s;--t:1.0s;--r:6"/>
+<circle class="d" cx="144.9" cy="29.9" r="1.9" style="--sx:-45.2px;--sy:129.6px;--d:1.34s;--t:0.36s;--r:6"/>
+<circle class="d" cx="149.5" cy="29.9" r="1.9" style="--sx:14.9px;--sy:105.8px;--d:0.33s;--t:1.16s;--r:6"/>
+<circle class="d" cx="154.1" cy="29.9" r="1.9" style="--sx:-41.6px;--sy:49.5px;--d:0.01s;--t:1.01s;--r:6"/>
+<circle class="d" cx="158.7" cy="29.9" r="1.9" style="--sx:-52.5px;--sy:115.4px;--d:1.33s;--t:1.66s;--r:6"/>
+<circle class="d" cx="163.3" cy="29.9" r="1.9" style="--sx:-78.7px;--sy:65.2px;--d:0.95s;--t:0.13s;--r:6"/>
+<circle class="d" cx="167.9" cy="29.9" r="1.5" style="--sx:36.3px;--sy:29.6px;--d:1.22s;--t:1.91s;--r:6"/>
+<circle class="d" cx="126.5" cy="34.5" r="1.7" style="--sx:-18.7px;--sy:98.3px;--d:0.14s;--t:1.52s;--r:7"/>
+<circle class="d" cx="131.1" cy="34.5" r="1.9" style="--sx:35.3px;--sy:74.6px;--d:0.29s;--t:0.39s;--r:7"/>
+<circle class="d" cx="135.7" cy="34.5" r="1.9" style="--sx:1.7px;--sy:82.2px;--d:0.0s;--t:0.36s;--r:7"/>
+<circle class="d" cx="140.3" cy="34.5" r="1.9" style="--sx:45.7px;--sy:95.4px;--d:0.04s;--t:2.1s;--r:7"/>
+<circle class="d" cx="144.9" cy="34.5" r="1.9" style="--sx:-20.9px;--sy:46.4px;--d:0.35s;--t:0.83s;--r:7"/>
+<circle class="d" cx="149.5" cy="34.5" r="1.9" style="--sx:-20.7px;--sy:87.8px;--d:1.19s;--t:2.38s;--r:7"/>
+<circle class="d" cx="154.1" cy="34.5" r="1.9" style="--sx:-61.3px;--sy:78.5px;--d:0.12s;--t:0.25s;--r:7"/>
+<circle class="d" cx="158.7" cy="34.5" r="1.9" style="--sx:-34.1px;--sy:101.1px;--d:1.16s;--t:0.39s;--r:7"/>
+<circle class="d" cx="163.3" cy="34.5" r="1.9" style="--sx:61.1px;--sy:78.0px;--d:0.74s;--t:0.35s;--r:7"/>
+<circle class="d" cx="167.9" cy="34.5" r="1.9" style="--sx:-33.4px;--sy:63.2px;--d:0.74s;--t:2.35s;--r:7"/>
+<circle class="d" cx="121.9" cy="39.1" r="1.5" style="--sx:68.9px;--sy:11.6px;--d:0.37s;--t:0.88s;--r:8"/>
+<circle class="d" cx="126.5" cy="39.1" r="1.9" style="--sx:55.7px;--sy:123.1px;--d:0.75s;--t:1.87s;--r:8"/>
+<circle class="d" cx="131.1" cy="39.1" r="1.9" style="--sx:-2.0px;--sy:95.2px;--d:1.14s;--t:2.36s;--r:8"/>
+<circle class="d" cx="135.7" cy="39.1" r="1.9" style="--sx:54.7px;--sy:4.7px;--d:1.15s;--t:1.78s;--r:8"/>
+<circle class="d" cx="140.3" cy="39.1" r="1.9" style="--sx:15.3px;--sy:119.0px;--d:0.5s;--t:0.07s;--r:8"/>
+<circle class="d" cx="144.9" cy="39.1" r="1.9" style="--sx:43.9px;--sy:69.5px;--d:0.36s;--t:1.66s;--r:8"/>
+<circle class="d" cx="149.5" cy="39.1" r="1.9" style="--sx:49.2px;--sy:47.7px;--d:1.31s;--t:2.37s;--r:8"/>
+<circle class="d" cx="154.1" cy="39.1" r="1.9" style="--sx:39.5px;--sy:48.6px;--d:0.31s;--t:0.54s;--r:8"/>
+<circle class="d" cx="158.7" cy="39.1" r="1.9" style="--sx:0.4px;--sy:96.3px;--d:0.87s;--t:2.16s;--r:8"/>
+<circle class="d" cx="163.3" cy="39.1" r="1.9" style="--sx:13.7px;--sy:15.4px;--d:0.91s;--t:1.92s;--r:8"/>
+<circle class="d" cx="167.9" cy="39.1" r="1.9" style="--sx:35.3px;--sy:95.1px;--d:1.27s;--t:1.88s;--r:8"/>
+<circle class="d" cx="172.5" cy="39.1" r="1.7" style="--sx:-25.3px;--sy:6.8px;--d:0.25s;--t:1.89s;--r:8"/>
+<circle class="d" cx="121.9" cy="43.7" r="1.9" style="--sx:-10.2px;--sy:119.7px;--d:1.36s;--t:0.95s;--r:9"/>
+<circle class="d" cx="126.5" cy="43.7" r="1.9" style="--sx:-42.7px;--sy:102.7px;--d:1.01s;--t:0.41s;--r:9"/>
+<circle class="d" cx="131.1" cy="43.7" r="1.9" style="--sx:37.8px;--sy:79.8px;--d:1.27s;--t:1.94s;--r:9"/>
+<circle class="d" cx="135.7" cy="43.7" r="1.9" style="--sx:55.7px;--sy:115.3px;--d:1.37s;--t:1.58s;--r:9"/>
+<circle class="d" cx="140.3" cy="43.7" r="1.9" style="--sx:-28.1px;--sy:105.4px;--d:0.18s;--t:0.03s;--r:9"/>
+<circle class="d" cx="154.1" cy="43.7" r="1.9" style="--sx:56.5px;--sy:45.8px;--d:0.74s;--t:2.24s;--r:9"/>
+<circle class="d" cx="158.7" cy="43.7" r="1.9" style="--sx:-79.8px;--sy:87.7px;--d:1.16s;--t:0.51s;--r:9"/>
+<circle class="d" cx="163.3" cy="43.7" r="1.9" style="--sx:-16.6px;--sy:100.8px;--d:0.34s;--t:1.41s;--r:9"/>
+<circle class="d" cx="167.9" cy="43.7" r="1.9" style="--sx:-23.7px;--sy:109.2px;--d:0.18s;--t:2.18s;--r:9"/>
+<circle class="d" cx="172.5" cy="43.7" r="1.9" style="--sx:-58.2px;--sy:100.5px;--d:0.82s;--t:2.17s;--r:9"/>
+<circle class="d" cx="117.3" cy="48.3" r="1.9" style="--sx:-37.4px;--sy:89.6px;--d:0.7s;--t:1.28s;--r:10"/>
+<circle class="d" cx="121.9" cy="48.3" r="1.9" style="--sx:14.5px;--sy:51.3px;--d:0.62s;--t:0.44s;--r:10"/>
+<circle class="d" cx="126.5" cy="48.3" r="1.9" style="--sx:92.2px;--sy:54.7px;--d:0.24s;--t:1.14s;--r:10"/>
+<circle class="d" cx="131.1" cy="48.3" r="1.9" style="--sx:6.8px;--sy:-6.1px;--d:0.46s;--t:1.24s;--r:10"/>
+<circle class="d" cx="135.7" cy="48.3" r="1.9" style="--sx:-55.1px;--sy:28.7px;--d:0.15s;--t:1.34s;--r:10"/>
+<circle class="d" cx="154.1" cy="48.3" r="1.8" style="--sx:-6.5px;--sy:95.0px;--d:1.08s;--t:1.22s;--r:10"/>
+<circle class="d" cx="158.7" cy="48.3" r="1.9" style="--sx:-76.1px;--sy:26.5px;--d:1.28s;--t:1.06s;--r:10"/>
+<circle class="d" cx="163.3" cy="48.3" r="1.9" style="--sx:-59.4px;--sy:16.0px;--d:0.72s;--t:1.66s;--r:10"/>
+<circle class="d" cx="167.9" cy="48.3" r="1.9" style="--sx:-76.5px;--sy:70.1px;--d:0.67s;--t:2.26s;--r:10"/>
+<circle class="d" cx="172.5" cy="48.3" r="1.9" style="--sx:-48.8px;--sy:-18.2px;--d:1.32s;--t:0.62s;--r:10"/>
+<circle class="d" cx="177.1" cy="48.3" r="1.8" style="--sx:-102.2px;--sy:24.5px;--d:1.18s;--t:0.33s;--r:10"/>
+<circle class="d" cx="112.7" cy="52.9" r="1.8" style="--sx:72.9px;--sy:85.1px;--d:0.1s;--t:0.58s;--r:11"/>
+<circle class="d" cx="117.3" cy="52.9" r="1.9" style="--sx:88.6px;--sy:77.3px;--d:1.1s;--t:2.15s;--r:11"/>
+<circle class="d" cx="121.9" cy="52.9" r="1.9" style="--sx:63.5px;--sy:104.2px;--d:0.92s;--t:0.34s;--r:11"/>
+<circle class="d" cx="126.5" cy="52.9" r="1.9" style="--sx:79.0px;--sy:-4.5px;--d:0.31s;--t:2.29s;--r:11"/>
+<circle class="d" cx="131.1" cy="52.9" r="1.9" style="--sx:-28.7px;--sy:81.6px;--d:1.39s;--t:2.0s;--r:11"/>
+<circle class="d" cx="135.7" cy="52.9" r="1.6" style="--sx:39.3px;--sy:92.9px;--d:0.72s;--t:0.81s;--r:11"/>
+<circle class="d" cx="158.7" cy="52.9" r="1.9" style="--sx:3.6px;--sy:90.9px;--d:1.01s;--t:0.05s;--r:11"/>
+<circle class="d" cx="163.3" cy="52.9" r="1.9" style="--sx:-66.2px;--sy:30.6px;--d:0.03s;--t:0.8s;--r:11"/>
+<circle class="d" cx="167.9" cy="52.9" r="1.9" style="--sx:-61.5px;--sy:8.1px;--d:0.09s;--t:2.36s;--r:11"/>
+<circle class="d" cx="172.5" cy="52.9" r="1.9" style="--sx:-6.5px;--sy:-28.3px;--d:0.15s;--t:0.64s;--r:11"/>
+<circle class="d" cx="177.1" cy="52.9" r="1.9" style="--sx:38.5px;--sy:65.7px;--d:0.38s;--t:0.31s;--r:11"/>
+<circle class="d" cx="181.7" cy="52.9" r="1.5" style="--sx:-101.9px;--sy:84.1px;--d:1.15s;--t:0.62s;--r:11"/>
+<circle class="d" cx="108.1" cy="57.5" r="1.5" style="--sx:84.4px;--sy:105.6px;--d:0.8s;--t:1.68s;--r:12"/>
+<circle class="d" cx="112.7" cy="57.5" r="1.9" style="--sx:50.7px;--sy:53.9px;--d:0.96s;--t:1.02s;--r:12"/>
+<circle class="d" cx="117.3" cy="57.5" r="1.9" style="--sx:99.5px;--sy:77.8px;--d:0.89s;--t:1.92s;--r:12"/>
+<circle class="d" cx="121.9" cy="57.5" r="1.9" style="--sx:89.3px;--sy:80.9px;--d:0.09s;--t:2.07s;--r:12"/>
+<circle class="d" cx="126.5" cy="57.5" r="1.9" style="--sx:-23.9px;--sy:57.0px;--d:0.77s;--t:2.22s;--r:12"/>
+<circle class="d" cx="131.1" cy="57.5" r="1.8" style="--sx:12.9px;--sy:72.3px;--d:0.74s;--t:0.57s;--r:12"/>
+<circle class="d" cx="158.7" cy="57.5" r="1.8" style="--sx:13.3px;--sy:64.1px;--d:0.07s;--t:0.48s;--r:12"/>
+<circle class="d" cx="163.3" cy="57.5" r="1.9" style="--sx:-32.9px;--sy:84.6px;--d:1.06s;--t:0.7s;--r:12"/>
+<circle class="d" cx="167.9" cy="57.5" r="1.9" style="--sx:-54.4px;--sy:43.7px;--d:0.49s;--t:0.04s;--r:12"/>
+<circle class="d" cx="172.5" cy="57.5" r="1.9" style="--sx:-25.3px;--sy:53.6px;--d:1.03s;--t:1.32s;--r:12"/>
+<circle class="d" cx="177.1" cy="57.5" r="1.9" style="--sx:-9.4px;--sy:94.9px;--d:1.31s;--t:0.26s;--r:12"/>
+<circle class="d" cx="181.7" cy="57.5" r="1.9" style="--sx:-12.4px;--sy:-4.0px;--d:0.69s;--t:2.0s;--r:12"/>
+<circle class="d" cx="108.1" cy="62.1" r="1.9" style="--sx:-5.5px;--sy:74.5px;--d:0.96s;--t:2.36s;--r:13"/>
+<circle class="d" cx="112.7" cy="62.1" r="1.9" style="--sx:-5.6px;--sy:100.1px;--d:0.99s;--t:1.53s;--r:13"/>
+<circle class="d" cx="117.3" cy="62.1" r="1.9" style="--sx:-9.1px;--sy:65.7px;--d:0.08s;--t:0.31s;--r:13"/>
+<circle class="d" cx="121.9" cy="62.1" r="1.9" style="--sx:87.5px;--sy:68.7px;--d:0.36s;--t:0.39s;--r:13"/>
+<circle class="d" cx="126.5" cy="62.1" r="1.8" style="--sx:84.0px;--sy:76.2px;--d:1.22s;--t:1.61s;--r:13"/>
+<circle class="d" cx="163.3" cy="62.1" r="1.9" style="--sx:-23.9px;--sy:77.7px;--d:0.41s;--t:1.1s;--r:13"/>
+<circle class="d" cx="167.9" cy="62.1" r="1.9" style="--sx:8.6px;--sy:83.8px;--d:0.37s;--t:2.31s;--r:13"/>
+<circle class="d" cx="172.5" cy="62.1" r="1.9" style="--sx:33.0px;--sy:29.0px;--d:0.34s;--t:2.32s;--r:13"/>
+<circle class="d" cx="177.1" cy="62.1" r="1.9" style="--sx:-47.4px;--sy:83.6px;--d:0.0s;--t:0.92s;--r:13"/>
+<circle class="d" cx="181.7" cy="62.1" r="1.9" style="--sx:-90.5px;--sy:48.1px;--d:0.28s;--t:1.21s;--r:13"/>
+<circle class="d" cx="186.3" cy="62.1" r="1.7" style="--sx:2.0px;--sy:40.4px;--d:0.13s;--t:0.96s;--r:13"/>
+<circle class="d" cx="103.5" cy="66.7" r="1.8" style="--sx:55.3px;--sy:37.6px;--d:0.43s;--t:0.56s;--r:14"/>
+<circle class="d" cx="108.1" cy="66.7" r="1.9" style="--sx:-10.9px;--sy:4.7px;--d:1.05s;--t:1.58s;--r:14"/>
+<circle class="d" cx="112.7" cy="66.7" r="1.9" style="--sx:18.6px;--sy:-38.8px;--d:0.55s;--t:0.78s;--r:14"/>
+<circle class="d" cx="117.3" cy="66.7" r="1.9" style="--sx:60.7px;--sy:31.5px;--d:1.01s;--t:1.54s;--r:14"/>
+<circle class="d" cx="121.9" cy="66.7" r="1.9" style="--sx:95.7px;--sy:54.4px;--d:1.25s;--t:1.51s;--r:14"/>
+<circle class="d" cx="163.3" cy="66.7" r="1.9" style="--sx:-23.4px;--sy:-37.2px;--d:0.2s;--t:1.26s;--r:14"/>
+<circle class="d" cx="167.9" cy="66.7" r="1.9" style="--sx:-93.8px;--sy:32.5px;--d:1.13s;--t:1.98s;--r:14"/>
+<circle class="d" cx="172.5" cy="66.7" r="1.9" style="--sx:-90.6px;--sy:-3.6px;--d:0.96s;--t:1.66s;--r:14"/>
+<circle class="d" cx="177.1" cy="66.7" r="1.9" style="--sx:-28.1px;--sy:48.5px;--d:0.19s;--t:0.87s;--r:14"/>
+<circle class="d" cx="181.7" cy="66.7" r="1.9" style="--sx:23.3px;--sy:79.3px;--d:0.78s;--t:1.51s;--r:14"/>
+<circle class="d" cx="186.3" cy="66.7" r="1.9" style="--sx:-85.4px;--sy:-12.5px;--d:0.69s;--t:0.01s;--r:14"/>
+<circle class="d" cx="98.9" cy="71.3" r="1.7" style="--sx:68.7px;--sy:-36.2px;--d:0.7s;--t:1.28s;--r:15"/>
+<circle class="d" cx="103.5" cy="71.3" r="1.9" style="--sx:32.6px;--sy:12.6px;--d:1.03s;--t:0.61s;--r:15"/>
+<circle class="d" cx="108.1" cy="71.3" r="1.9" style="--sx:75.9px;--sy:48.5px;--d:1.02s;--t:0.49s;--r:15"/>
+<circle class="d" cx="112.7" cy="71.3" r="1.9" style="--sx:29.4px;--sy:-49.0px;--d:0.69s;--t:0.92s;--r:15"/>
+<circle class="d" cx="117.3" cy="71.3" r="1.9" style="--sx:-35.7px;--sy:38.6px;--d:1.07s;--t:1.48s;--r:15"/>
+<circle class="d" cx="163.3" cy="71.3" r="1.5" style="--sx:-30.0px;--sy:12.5px;--d:0.21s;--t:0.61s;--r:15"/>
+<circle class="d" cx="167.9" cy="71.3" r="1.9" style="--sx:-22.6px;--sy:-14.2px;--d:0.79s;--t:0.03s;--r:15"/>
+<circle class="d" cx="172.5" cy="71.3" r="1.9" style="--sx:13.2px;--sy:45.3px;--d:0.94s;--t:1.66s;--r:15"/>
+<circle class="d" cx="177.1" cy="71.3" r="1.9" style="--sx:-49.3px;--sy:-8.6px;--d:0.72s;--t:1.12s;--r:15"/>
+<circle class="d" cx="181.7" cy="71.3" r="1.9" style="--sx:-61.4px;--sy:35.7px;--d:1.25s;--t:0.48s;--r:15"/>
+<circle class="d" cx="186.3" cy="71.3" r="1.9" style="--sx:37.6px;--sy:19.3px;--d:0.02s;--t:1.1s;--r:15"/>
+<circle class="d" cx="190.9" cy="71.3" r="1.9" style="--sx:-10.2px;--sy:-41.3px;--d:0.63s;--t:0.64s;--r:15"/>
+<circle class="d" cx="94.3" cy="75.9" r="1.5" style="--sx:72.3px;--sy:100.6px;--d:0.29s;--t:1.4s;--r:16"/>
+<circle class="d" cx="98.9" cy="75.9" r="1.9" style="--sx:84.7px;--sy:70.3px;--d:1.33s;--t:0.32s;--r:16"/>
+<circle class="d" cx="103.5" cy="75.9" r="1.9" style="--sx:68.1px;--sy:-26.3px;--d:1.24s;--t:1.69s;--r:16"/>
+<circle class="d" cx="108.1" cy="75.9" r="1.9" style="--sx:47.9px;--sy:100.6px;--d:0.68s;--t:0.06s;--r:16"/>
+<circle class="d" cx="112.7" cy="75.9" r="1.9" style="--sx:90.6px;--sy:26.6px;--d:0.63s;--t:0.72s;--r:16"/>
+<circle class="d" cx="117.3" cy="75.9" r="1.5" style="--sx:59.6px;--sy:61.6px;--d:0.44s;--t:2.02s;--r:16"/>
+<circle class="d" cx="167.9" cy="75.9" r="1.9" style="--sx:48.6px;--sy:26.1px;--d:1.17s;--t:0.29s;--r:16"/>
+<circle class="d" cx="172.5" cy="75.9" r="1.9" style="--sx:35.2px;--sy:-4.8px;--d:1.26s;--t:0.7s;--r:16"/>
+<circle class="d" cx="177.1" cy="75.9" r="1.9" style="--sx:-64.7px;--sy:61.4px;--d:1.4s;--t:1.41s;--r:16"/>
+<circle class="d" cx="181.7" cy="75.9" r="1.9" style="--sx:-68.0px;--sy:65.5px;--d:0.39s;--t:0.12s;--r:16"/>
+<circle class="d" cx="186.3" cy="75.9" r="1.9" style="--sx:19.6px;--sy:68.9px;--d:0.4s;--t:2.25s;--r:16"/>
+<circle class="d" cx="190.9" cy="75.9" r="1.9" style="--sx:-43.5px;--sy:66.5px;--d:0.72s;--t:0.46s;--r:16"/>
+<circle class="d" cx="195.5" cy="75.9" r="1.6" style="--sx:-103.0px;--sy:81.2px;--d:1.24s;--t:1.95s;--r:16"/>
+<circle class="d" cx="94.3" cy="80.5" r="1.9" style="--sx:0.9px;--sy:-35.3px;--d:1.32s;--t:1.32s;--r:17"/>
+<circle class="d" cx="98.9" cy="80.5" r="1.9" style="--sx:44.9px;--sy:3.2px;--d:1.03s;--t:1.08s;--r:17"/>
+<circle class="d" cx="103.5" cy="80.5" r="1.9" style="--sx:44.8px;--sy:-43.5px;--d:0.4s;--t:0.12s;--r:17"/>
+<circle class="d" cx="108.1" cy="80.5" r="1.9" style="--sx:64.7px;--sy:8.0px;--d:0.66s;--t:0.82s;--r:17"/>
+<circle class="d" cx="112.7" cy="80.5" r="1.6" style="--sx:14.2px;--sy:86.4px;--d:1.37s;--t:0.62s;--r:17"/>
+<circle class="d" cx="167.9" cy="80.5" r="1.5" style="--sx:-45.1px;--sy:-15.7px;--d:0.78s;--t:0.95s;--r:17"/>
+<circle class="d" cx="172.5" cy="80.5" r="1.9" style="--sx:-9.3px;--sy:48.6px;--d:0.29s;--t:2.17s;--r:17"/>
+<circle class="d" cx="177.1" cy="80.5" r="1.9" style="--sx:-67.4px;--sy:21.4px;--d:1.27s;--t:2.39s;--r:17"/>
+<circle class="d" cx="181.7" cy="80.5" r="1.9" style="--sx:-62.9px;--sy:29.9px;--d:0.27s;--t:0.22s;--r:17"/>
+<circle class="d" cx="186.3" cy="80.5" r="1.9" style="--sx:-52.3px;--sy:40.9px;--d:0.33s;--t:0.62s;--r:17"/>
+<circle class="d" cx="190.9" cy="80.5" r="1.9" style="--sx:-112.0px;--sy:-11.2px;--d:1.05s;--t:0.99s;--r:17"/>
+<circle class="d" cx="195.5" cy="80.5" r="1.9" style="--sx:-97.9px;--sy:50.5px;--d:0.53s;--t:0.81s;--r:17"/>
+<circle class="d" cx="89.7" cy="85.1" r="1.8" style="--sx:96.5px;--sy:32.1px;--d:1.35s;--t:0.3s;--r:18"/>
+<circle class="d" cx="94.3" cy="85.1" r="1.9" style="--sx:-10.6px;--sy:14.8px;--d:1.21s;--t:0.52s;--r:18"/>
+<circle class="d" cx="98.9" cy="85.1" r="1.9" style="--sx:43.1px;--sy:55.6px;--d:0.56s;--t:1.07s;--r:18"/>
+<circle class="d" cx="103.5" cy="85.1" r="1.9" style="--sx:114.3px;--sy:-4.9px;--d:1.22s;--t:0.05s;--r:18"/>
+<circle class="d" cx="108.1" cy="85.1" r="1.7" style="--sx:105.1px;--sy:29.7px;--d:1.25s;--t:1.14s;--r:18"/>
+<circle class="d" cx="172.5" cy="85.1" r="1.9" style="--sx:-26.2px;--sy:15.5px;--d:0.55s;--t:2.22s;--r:18"/>
+<circle class="d" cx="177.1" cy="85.1" r="1.9" style="--sx:3.9px;--sy:-49.7px;--d:1.36s;--t:0.6s;--r:18"/>
+<circle class="d" cx="181.7" cy="85.1" r="1.9" style="--sx:-10.2px;--sy:36.0px;--d:0.73s;--t:1.64s;--r:18"/>
+<circle class="d" cx="186.3" cy="85.1" r="1.9" style="--sx:24.3px;--sy:-8.3px;--d:0.91s;--t:1.84s;--r:18"/>
+<circle class="d" cx="190.9" cy="85.1" r="1.9" style="--sx:-101.0px;--sy:31.8px;--d:0.06s;--t:1.88s;--r:18"/>
+<circle class="d" cx="195.5" cy="85.1" r="1.9" style="--sx:-39.9px;--sy:92.4px;--d:0.9s;--t:0.73s;--r:18"/>
+<circle class="d" cx="200.1" cy="85.1" r="1.8" style="--sx:-25.0px;--sy:45.0px;--d:0.89s;--t:1.68s;--r:18"/>
+<circle class="d" cx="85.1" cy="89.7" r="1.6" style="--sx:78.3px;--sy:25.2px;--d:0.73s;--t:1.4s;--r:19"/>
+<circle class="d" cx="89.7" cy="89.7" r="1.9" style="--sx:28.6px;--sy:36.0px;--d:0.84s;--t:0.03s;--r:19"/>
+<circle class="d" cx="94.3" cy="89.7" r="1.9" style="--sx:35.6px;--sy:63.0px;--d:1.34s;--t:1.55s;--r:19"/>
+<circle class="d" cx="98.9" cy="89.7" r="1.9" style="--sx:89.4px;--sy:-25.3px;--d:0.33s;--t:0.59s;--r:19"/>
+<circle class="d" cx="103.5" cy="89.7" r="1.8" style="--sx:108.8px;--sy:-5.0px;--d:0.43s;--t:0.05s;--r:19"/>
+<circle class="d" cx="172.5" cy="89.7" r="1.5" style="--sx:-91.0px;--sy:12.2px;--d:0.59s;--t:0.62s;--r:19"/>
+<circle class="d" cx="177.1" cy="89.7" r="1.9" style="--sx:-68.1px;--sy:-55.3px;--d:0.32s;--t:0.08s;--r:19"/>
+<circle class="d" cx="181.7" cy="89.7" r="1.9" style="--sx:-61.8px;--sy:55.6px;--d:0.96s;--t:0.48s;--r:19"/>
+<circle class="d" cx="186.3" cy="89.7" r="1.9" style="--sx:-19.1px;--sy:-54.3px;--d:0.71s;--t:0.49s;--r:19"/>
+<circle class="d" cx="190.9" cy="89.7" r="1.9" style="--sx:0.2px;--sy:3.1px;--d:1.15s;--t:0.55s;--r:19"/>
+<circle class="d" cx="195.5" cy="89.7" r="1.9" style="--sx:-35.8px;--sy:80.1px;--d:0.41s;--t:2.28s;--r:19"/>
+<circle class="d" cx="200.1" cy="89.7" r="1.9" style="--sx:-87.5px;--sy:12.4px;--d:0.31s;--t:1.0s;--r:19"/>
+<circle class="d" cx="204.7" cy="89.7" r="1.5" style="--sx:-97.1px;--sy:-55.6px;--d:0.2s;--t:0.94s;--r:19"/>
+<circle class="d" cx="85.1" cy="94.3" r="1.9" style="--sx:80.3px;--sy:83.7px;--d:0.2s;--t:0.12s;--r:20"/>
+<circle class="d" cx="89.7" cy="94.3" r="1.9" style="--sx:104.1px;--sy:25.4px;--d:1.26s;--t:2.12s;--r:20"/>
+<circle class="d" cx="94.3" cy="94.3" r="1.9" style="--sx:44.2px;--sy:-72.5px;--d:1.3s;--t:0.79s;--r:20"/>
+<circle class="d" cx="98.9" cy="94.3" r="1.8" style="--sx:78.8px;--sy:78.0px;--d:1.04s;--t:0.08s;--r:20"/>
+<circle class="d" cx="177.1" cy="94.3" r="1.9" style="--sx:-55.1px;--sy:-35.4px;--d:0.52s;--t:0.8s;--r:20"/>
+<circle class="d" cx="181.7" cy="94.3" r="1.9" style="--sx:-32.4px;--sy:10.6px;--d:0.39s;--t:0.84s;--r:20"/>
+<circle class="d" cx="186.3" cy="94.3" r="1.9" style="--sx:-12.1px;--sy:-0.9px;--d:1.35s;--t:0.5s;--r:20"/>
+<circle class="d" cx="190.9" cy="94.3" r="1.9" style="--sx:-88.7px;--sy:63.7px;--d:1.15s;--t:1.04s;--r:20"/>
+<circle class="d" cx="195.5" cy="94.3" r="1.9" style="--sx:4.1px;--sy:23.7px;--d:0.52s;--t:2.21s;--r:20"/>
+<circle class="d" cx="200.1" cy="94.3" r="1.9" style="--sx:-36.0px;--sy:52.1px;--d:1.26s;--t:0.07s;--r:20"/>
+<circle class="d" cx="204.7" cy="94.3" r="1.9" style="--sx:-118.6px;--sy:45.2px;--d:1.07s;--t:0.1s;--r:20"/>
+<circle class="d" cx="80.5" cy="98.9" r="1.9" style="--sx:86.2px;--sy:6.6px;--d:1.29s;--t:0.62s;--r:21"/>
+<circle class="d" cx="85.1" cy="98.9" r="1.9" style="--sx:60.8px;--sy:-73.5px;--d:0.47s;--t:0.65s;--r:21"/>
+<circle class="d" cx="89.7" cy="98.9" r="1.9" style="--sx:118.1px;--sy:-14.2px;--d:0.37s;--t:1.72s;--r:21"/>
+<circle class="d" cx="94.3" cy="98.9" r="1.8" style="--sx:35.9px;--sy:40.7px;--d:0.01s;--t:1.81s;--r:21"/>
+<circle class="d" cx="177.1" cy="98.9" r="1.5" style="--sx:25.2px;--sy:-29.6px;--d:1.32s;--t:0.06s;--r:21"/>
+<circle class="d" cx="181.7" cy="98.9" r="1.9" style="--sx:-28.9px;--sy:57.2px;--d:1.34s;--t:2.29s;--r:21"/>
+<circle class="d" cx="186.3" cy="98.9" r="1.9" style="--sx:-69.4px;--sy:28.5px;--d:0.6s;--t:1.18s;--r:21"/>
+<circle class="d" cx="190.9" cy="98.9" r="1.9" style="--sx:-12.9px;--sy:-12.6px;--d:1.12s;--t:1.77s;--r:21"/>
+<circle class="d" cx="195.5" cy="98.9" r="1.9" style="--sx:-17.3px;--sy:-60.8px;--d:0.85s;--t:0.79s;--r:21"/>
+<circle class="d" cx="200.1" cy="98.9" r="1.9" style="--sx:-73.3px;--sy:45.9px;--d:1.1s;--t:0.19s;--r:21"/>
+<circle class="d" cx="204.7" cy="98.9" r="1.9" style="--sx:-34.9px;--sy:67.9px;--d:0.35s;--t:0.16s;--r:21"/>
+<circle class="d" cx="209.3" cy="98.9" r="1.7" style="--sx:-4.0px;--sy:14.9px;--d:0.46s;--t:2.35s;--r:21"/>
+<circle class="d" cx="75.9" cy="103.5" r="1.8" style="--sx:130.4px;--sy:-55.5px;--d:0.37s;--t:0.2s;--r:22"/>
+<circle class="d" cx="80.5" cy="103.5" r="1.9" style="--sx:113.1px;--sy:29.9px;--d:0.99s;--t:1.07s;--r:22"/>
+<circle class="d" cx="85.1" cy="103.5" r="1.9" style="--sx:67.2px;--sy:49.1px;--d:0.87s;--t:1.62s;--r:22"/>
+<circle class="d" cx="89.7" cy="103.5" r="1.9" style="--sx:56.6px;--sy:-75.9px;--d:0.93s;--t:0.29s;--r:22"/>
+<circle class="d" cx="181.7" cy="103.5" r="1.9" style="--sx:-11.1px;--sy:-38.8px;--d:0.79s;--t:0.9s;--r:22"/>
+<circle class="d" cx="186.3" cy="103.5" r="1.9" style="--sx:-41.8px;--sy:-37.9px;--d:0.35s;--t:0.59s;--r:22"/>
+<circle class="d" cx="190.9" cy="103.5" r="1.9" style="--sx:-0.8px;--sy:59.5px;--d:0.81s;--t:0.78s;--r:22"/>
+<circle class="d" cx="195.5" cy="103.5" r="1.9" style="--sx:-111.6px;--sy:46.1px;--d:0.71s;--t:0.56s;--r:22"/>
+<circle class="d" cx="200.1" cy="103.5" r="1.9" style="--sx:-29.7px;--sy:-62.7px;--d:1.39s;--t:0.25s;--r:22"/>
+<circle class="d" cx="204.7" cy="103.5" r="1.9" style="--sx:-129.0px;--sy:9.1px;--d:1.18s;--t:2.19s;--r:22"/>
+<circle class="d" cx="209.3" cy="103.5" r="1.9" style="--sx:-20.1px;--sy:8.6px;--d:0.17s;--t:0.45s;--r:22"/>
+<circle class="d" cx="71.3" cy="108.1" r="1.6" style="--sx:136.1px;--sy:-17.2px;--d:1.3s;--t:0.89s;--r:23"/>
+<circle class="d" cx="75.9" cy="108.1" r="1.9" style="--sx:107.0px;--sy:-46.9px;--d:0.36s;--t:1.87s;--r:23"/>
+<circle class="d" cx="80.5" cy="108.1" r="1.9" style="--sx:91.2px;--sy:-15.6px;--d:0.83s;--t:1.49s;--r:23"/>
+<circle class="d" cx="85.1" cy="108.1" r="1.9" style="--sx:71.9px;--sy:40.7px;--d:0.2s;--t:0.49s;--r:23"/>
+<circle class="d" cx="181.7" cy="108.1" r="1.5" style="--sx:-36.4px;--sy:55.0px;--d:0.91s;--t:0.49s;--r:23"/>
+<circle class="d" cx="186.3" cy="108.1" r="1.9" style="--sx:6.5px;--sy:-3.6px;--d:0.95s;--t:0.44s;--r:23"/>
+<circle class="d" cx="190.9" cy="108.1" r="1.9" style="--sx:-57.4px;--sy:26.5px;--d:1.11s;--t:1.32s;--r:23"/>
+<circle class="d" cx="195.5" cy="108.1" r="1.9" style="--sx:-24.8px;--sy:3.0px;--d:0.55s;--t:1.32s;--r:23"/>
+<circle class="d" cx="200.1" cy="108.1" r="1.9" style="--sx:-68.4px;--sy:-25.4px;--d:0.23s;--t:1.67s;--r:23"/>
+<circle class="d" cx="204.7" cy="108.1" r="1.9" style="--sx:-93.4px;--sy:16.0px;--d:0.43s;--t:2.29s;--r:23"/>
+<circle class="d" cx="209.3" cy="108.1" r="1.9" style="--sx:-85.1px;--sy:48.8px;--d:0.5s;--t:1.0s;--r:23"/>
+<circle class="d" cx="213.9" cy="108.1" r="1.9" style="--sx:-14.2px;--sy:-67.1px;--d:0.51s;--t:0.47s;--r:23"/>
+<circle class="d" cx="71.3" cy="112.7" r="1.9" style="--sx:70.9px;--sy:-47.3px;--d:0.01s;--t:2.16s;--r:24"/>
+<circle class="d" cx="75.9" cy="112.7" r="1.9" style="--sx:7.0px;--sy:21.9px;--d:0.57s;--t:2.12s;--r:24"/>
+<circle class="d" cx="80.5" cy="112.7" r="1.9" style="--sx:35.4px;--sy:-3.7px;--d:0.02s;--t:1.32s;--r:24"/>
+<circle class="d" cx="186.3" cy="112.7" r="1.9" style="--sx:-87.5px;--sy:-70.5px;--d:0.12s;--t:1.49s;--r:24"/>
+<circle class="d" cx="190.9" cy="112.7" r="1.9" style="--sx:-82.8px;--sy:29.7px;--d:0.2s;--t:0.68s;--r:24"/>
+<circle class="d" cx="195.5" cy="112.7" r="1.9" style="--sx:-124.6px;--sy:-21.7px;--d:0.15s;--t:1.18s;--r:24"/>
+<circle class="d" cx="200.1" cy="112.7" r="1.9" style="--sx:-26.4px;--sy:-85.5px;--d:0.28s;--t:0.3s;--r:24"/>
+<circle class="d" cx="204.7" cy="112.7" r="1.9" style="--sx:16.5px;--sy:-39.2px;--d:0.68s;--t:0.13s;--r:24"/>
+<circle class="d" cx="209.3" cy="112.7" r="1.9" style="--sx:-17.5px;--sy:-33.8px;--d:1.27s;--t:1.49s;--r:24"/>
+<circle class="d" cx="213.9" cy="112.7" r="1.9" style="--sx:-52.2px;--sy:-40.1px;--d:1.1s;--t:0.53s;--r:24"/>
+<circle class="d" cx="218.5" cy="112.7" r="1.7" style="--sx:-132.0px;--sy:30.1px;--d:1.16s;--t:0.44s;--r:24"/>
+<circle class="d" cx="66.7" cy="117.3" r="1.9" style="--sx:90.6px;--sy:33.5px;--d:0.73s;--t:0.92s;--r:25"/>
+<circle class="d" cx="71.3" cy="117.3" r="1.9" style="--sx:104.4px;--sy:11.7px;--d:1.01s;--t:2.15s;--r:25"/>
+<circle class="d" cx="75.9" cy="117.3" r="1.9" style="--sx:129.3px;--sy:-0.8px;--d:1.06s;--t:0.09s;--r:25"/>
+<circle class="d" cx="186.3" cy="117.3" r="1.5" style="--sx:-24.7px;--sy:-39.4px;--d:0.84s;--t:1.32s;--r:25"/>
+<circle class="d" cx="190.9" cy="117.3" r="1.9" style="--sx:-74.6px;--sy:-47.8px;--d:0.59s;--t:1.4s;--r:25"/>
+<circle class="d" cx="195.5" cy="117.3" r="1.9" style="--sx:-106.3px;--sy:13.1px;--d:0.63s;--t:1.05s;--r:25"/>
+<circle class="d" cx="200.1" cy="117.3" r="1.9" style="--sx:9.4px;--sy:-6.9px;--d:0.69s;--t:0.56s;--r:25"/>
+<circle class="d" cx="204.7" cy="117.3" r="1.9" style="--sx:-51.5px;--sy:-86.5px;--d:0.64s;--t:0.43s;--r:25"/>
+<circle class="d" cx="209.3" cy="117.3" r="1.9" style="--sx:-87.9px;--sy:-11.7px;--d:0.18s;--t:1.03s;--r:25"/>
+<circle class="d" cx="213.9" cy="117.3" r="1.9" style="--sx:-22.1px;--sy:12.9px;--d:0.71s;--t:0.1s;--r:25"/>
+<circle class="d" cx="218.5" cy="117.3" r="1.9" style="--sx:-86.3px;--sy:-33.4px;--d:1.03s;--t:1.87s;--r:25"/>
+<circle class="d" cx="62.1" cy="121.9" r="1.7" style="--sx:66.5px;--sy:-22.0px;--d:0.71s;--t:0.91s;--r:26"/>
+<circle class="d" cx="66.7" cy="121.9" r="1.9" style="--sx:108.6px;--sy:-29.7px;--d:1.2s;--t:2.39s;--r:26"/>
+<circle class="d" cx="71.3" cy="121.9" r="1.9" style="--sx:67.8px;--sy:-92.5px;--d:0.27s;--t:2.36s;--r:26"/>
+<circle class="d" cx="190.9" cy="121.9" r="1.9" style="--sx:-121.8px;--sy:-16.7px;--d:1.28s;--t:0.4s;--r:26"/>
+<circle class="d" cx="195.5" cy="121.9" r="1.9" style="--sx:-29.9px;--sy:-95.6px;--d:0.09s;--t:0.84s;--r:26"/>
+<circle class="d" cx="200.1" cy="121.9" r="1.9" style="--sx:-51.7px;--sy:-52.6px;--d:1.26s;--t:0.66s;--r:26"/>
+<circle class="d" cx="204.7" cy="121.9" r="1.9" style="--sx:-45.4px;--sy:-48.5px;--d:0.7s;--t:2.21s;--r:26"/>
+<circle class="d" cx="209.3" cy="121.9" r="1.9" style="--sx:-51.5px;--sy:18.9px;--d:0.71s;--t:0.77s;--r:26"/>
+<circle class="d" cx="213.9" cy="121.9" r="1.9" style="--sx:-33.5px;--sy:-12.9px;--d:0.23s;--t:2.25s;--r:26"/>
+<circle class="d" cx="218.5" cy="121.9" r="1.9" style="--sx:-103.7px;--sy:-89.1px;--d:0.24s;--t:1.88s;--r:26"/>
+<circle class="d" cx="223.1" cy="121.9" r="1.8" style="--sx:-32.2px;--sy:17.9px;--d:0.89s;--t:0.86s;--r:26"/>
+<circle class="d" cx="57.5" cy="126.5" r="1.5" style="--sx:131.3px;--sy:-68.0px;--d:0.81s;--t:2.12s;--r:27"/>
+<circle class="d" cx="62.1" cy="126.5" r="1.9" style="--sx:148.2px;--sy:23.4px;--d:0.88s;--t:0.95s;--r:27"/>
+<circle class="d" cx="66.7" cy="126.5" r="1.9" style="--sx:92.6px;--sy:-64.6px;--d:1.39s;--t:1.39s;--r:27"/>
+<circle class="d" cx="71.3" cy="126.5" r="1.5" style="--sx:31.2px;--sy:28.5px;--d:0.62s;--t:0.42s;--r:27"/>
+<circle class="d" cx="195.5" cy="126.5" r="1.9" style="--sx:-49.0px;--sy:-42.9px;--d:1.15s;--t:0.61s;--r:27"/>
+<circle class="d" cx="200.1" cy="126.5" r="1.9" style="--sx:-103.8px;--sy:-86.2px;--d:0.82s;--t:1.59s;--r:27"/>
+<circle class="d" cx="204.7" cy="126.5" r="1.9" style="--sx:-58.8px;--sy:-22.2px;--d:0.05s;--t:0.36s;--r:27"/>
+<circle class="d" cx="209.3" cy="126.5" r="1.9" style="--sx:-101.3px;--sy:-60.3px;--d:0.72s;--t:2.15s;--r:27"/>
+<circle class="d" cx="213.9" cy="126.5" r="1.9" style="--sx:-40.9px;--sy:2.8px;--d:0.91s;--t:0.05s;--r:27"/>
+<circle class="d" cx="218.5" cy="126.5" r="1.9" style="--sx:-23.6px;--sy:-24.5px;--d:0.15s;--t:0.86s;--r:27"/>
+<circle class="d" cx="223.1" cy="126.5" r="1.9" style="--sx:-66.1px;--sy:35.0px;--d:0.82s;--t:0.49s;--r:27"/>
+<circle class="d" cx="227.7" cy="126.5" r="1.6" style="--sx:-119.7px;--sy:-64.0px;--d:0.19s;--t:2.25s;--r:27"/>
+<circle class="d" cx="57.5" cy="131.1" r="1.9" style="--sx:90.9px;--sy:1.0px;--d:0.13s;--t:1.53s;--r:28"/>
+<circle class="d" cx="62.1" cy="131.1" r="1.9" style="--sx:133.9px;--sy:-81.1px;--d:0.56s;--t:0.63s;--r:28"/>
+<circle class="d" cx="66.7" cy="131.1" r="1.5" style="--sx:144.6px;--sy:-25.3px;--d:0.79s;--t:0.84s;--r:28"/>
+<circle class="d" cx="195.5" cy="131.1" r="1.8" style="--sx:-80.8px;--sy:-72.1px;--d:1.31s;--t:1.76s;--r:28"/>
+<circle class="d" cx="200.1" cy="131.1" r="1.9" style="--sx:-52.2px;--sy:46.1px;--d:0.06s;--t:1.28s;--r:28"/>
+<circle class="d" cx="204.7" cy="131.1" r="1.9" style="--sx:-89.9px;--sy:-8.2px;--d:0.08s;--t:1.87s;--r:28"/>
+<circle class="d" cx="209.3" cy="131.1" r="1.9" style="--sx:-2.9px;--sy:-25.3px;--d:1.32s;--t:0.34s;--r:28"/>
+<circle class="d" cx="213.9" cy="131.1" r="1.9" style="--sx:-47.2px;--sy:29.4px;--d:0.71s;--t:1.54s;--r:28"/>
+<circle class="d" cx="218.5" cy="131.1" r="1.9" style="--sx:-58.3px;--sy:-60.7px;--d:0.43s;--t:0.72s;--r:28"/>
+<circle class="d" cx="223.1" cy="131.1" r="1.9" style="--sx:-3.9px;--sy:-7.3px;--d:1.1s;--t:1.72s;--r:28"/>
+<circle class="d" cx="227.7" cy="131.1" r="1.9" style="--sx:-7.0px;--sy:-27.0px;--d:1.04s;--t:1.12s;--r:28"/>
+<circle class="d" cx="52.9" cy="135.7" r="1.8" style="--sx:91.5px;--sy:-88.2px;--d:0.32s;--t:0.25s;--r:29"/>
+<circle class="d" cx="57.5" cy="135.7" r="1.9" style="--sx:91.5px;--sy:-18.8px;--d:0.47s;--t:1.8s;--r:29"/>
+<circle class="d" cx="62.1" cy="135.7" r="1.5" style="--sx:60.2px;--sy:-103.7px;--d:1.0s;--t:0.64s;--r:29"/>
+<circle class="d" cx="200.1" cy="135.7" r="1.9" style="--sx:-102.7px;--sy:-52.0px;--d:1.1s;--t:1.26s;--r:29"/>
+<circle class="d" cx="204.7" cy="135.7" r="1.9" style="--sx:-63.6px;--sy:29.3px;--d:1.35s;--t:0.52s;--r:29"/>
+<circle class="d" cx="209.3" cy="135.7" r="1.9" style="--sx:-54.9px;--sy:-41.3px;--d:0.36s;--t:0.57s;--r:29"/>
+<circle class="d" cx="213.9" cy="135.7" r="1.9" style="--sx:-69.7px;--sy:-112.2px;--d:1.04s;--t:0.78s;--r:29"/>
+<circle class="d" cx="218.5" cy="135.7" r="1.9" style="--sx:-37.8px;--sy:-65.9px;--d:0.33s;--t:2.18s;--r:29"/>
+<circle class="d" cx="223.1" cy="135.7" r="1.9" style="--sx:-121.3px;--sy:-83.2px;--d:0.93s;--t:2.35s;--r:29"/>
+<circle class="d" cx="227.7" cy="135.7" r="1.9" style="--sx:-152.5px;--sy:-20.5px;--d:0.98s;--t:2.06s;--r:29"/>
+<circle class="d" cx="232.3" cy="135.7" r="1.8" style="--sx:-148.0px;--sy:-8.3px;--d:0.8s;--t:0.74s;--r:29"/>
+<circle class="d" cx="48.3" cy="140.3" r="1.7" style="--sx:113.8px;--sy:22.2px;--d:0.11s;--t:2.19s;--r:30"/>
+<circle class="d" cx="52.9" cy="140.3" r="1.9" style="--sx:102.4px;--sy:-28.8px;--d:0.15s;--t:2.23s;--r:30"/>
+<circle class="d" cx="57.5" cy="140.3" r="1.6" style="--sx:72.8px;--sy:-14.2px;--d:0.04s;--t:0.1s;--r:30"/>
+<circle class="d" cx="200.1" cy="140.3" r="1.8" style="--sx:-75.4px;--sy:-98.7px;--d:0.98s;--t:1.77s;--r:30"/>
+<circle class="d" cx="204.7" cy="140.3" r="1.9" style="--sx:-1.2px;--sy:-14.4px;--d:0.51s;--t:1.96s;--r:30"/>
+<circle class="d" cx="209.3" cy="140.3" r="1.9" style="--sx:-30.1px;--sy:-107.5px;--d:0.09s;--t:2.08s;--r:30"/>
+<circle class="d" cx="213.9" cy="140.3" r="1.9" style="--sx:0.1px;--sy:-78.9px;--d:0.15s;--t:0.49s;--r:30"/>
+<circle class="d" cx="218.5" cy="140.3" r="1.9" style="--sx:-60.0px;--sy:-29.5px;--d:1.19s;--t:1.95s;--r:30"/>
+<circle class="d" cx="223.1" cy="140.3" r="1.9" style="--sx:-124.2px;--sy:-93.4px;--d:0.88s;--t:0.69s;--r:30"/>
+<circle class="d" cx="227.7" cy="140.3" r="1.9" style="--sx:-60.2px;--sy:-24.4px;--d:1.06s;--t:0.49s;--r:30"/>
+<circle class="d" cx="232.3" cy="140.3" r="1.9" style="--sx:-107.0px;--sy:8.1px;--d:0.03s;--t:0.62s;--r:30"/>
+<circle class="d" cx="236.9" cy="140.3" r="1.6" style="--sx:-103.5px;--sy:27.2px;--d:0.52s;--t:0.77s;--r:30"/>
+<circle class="d" cx="43.7" cy="144.9" r="1.5" style="--sx:158.8px;--sy:-56.4px;--d:1.19s;--t:1.48s;--r:31"/>
+<circle class="d" cx="48.3" cy="144.9" r="1.9" style="--sx:149.3px;--sy:-33.8px;--d:0.61s;--t:1.86s;--r:31"/>
+<circle class="d" cx="52.9" cy="144.9" r="1.6" style="--sx:55.9px;--sy:11.4px;--d:0.75s;--t:0.52s;--r:31"/>
+<circle class="d" cx="204.7" cy="144.9" r="1.9" style="--sx:-41.9px;--sy:-62.1px;--d:1.15s;--t:0.41s;--r:31"/>
+<circle class="d" cx="209.3" cy="144.9" r="1.9" style="--sx:-26.1px;--sy:-43.4px;--d:1.07s;--t:2.35s;--r:31"/>
+<circle class="d" cx="213.9" cy="144.9" r="1.9" style="--sx:-10.7px;--sy:-42.2px;--d:0.69s;--t:1.91s;--r:31"/>
+<circle class="d" cx="218.5" cy="144.9" r="1.9" style="--sx:-48.8px;--sy:7.9px;--d:0.49s;--t:2.0s;--r:31"/>
+<circle class="d" cx="223.1" cy="144.9" r="1.9" style="--sx:-81.1px;--sy:33.9px;--d:0.4s;--t:0.52s;--r:31"/>
+<circle class="d" cx="227.7" cy="144.9" r="1.9" style="--sx:-98.1px;--sy:-97.3px;--d:0.15s;--t:1.53s;--r:31"/>
+<circle class="d" cx="232.3" cy="144.9" r="1.9" style="--sx:-23.1px;--sy:-9.1px;--d:0.98s;--t:1.89s;--r:31"/>
+<circle class="d" cx="236.9" cy="144.9" r="1.9" style="--sx:-122.8px;--sy:-78.0px;--d:0.56s;--t:0.95s;--r:31"/>
+<circle class="d" cx="43.7" cy="149.5" r="1.9" style="--sx:121.6px;--sy:-63.2px;--d:1.24s;--t:0.06s;--r:32"/>
+<circle class="d" cx="48.3" cy="149.5" r="1.5" style="--sx:110.1px;--sy:-8.8px;--d:1.26s;--t:1.2s;--r:32"/>
+<circle class="d" cx="204.7" cy="149.5" r="1.6" style="--sx:-112.1px;--sy:3.4px;--d:0.33s;--t:1.11s;--r:32"/>
+<circle class="d" cx="209.3" cy="149.5" r="1.9" style="--sx:-130.2px;--sy:-62.0px;--d:1.05s;--t:1.55s;--r:32"/>
+<circle class="d" cx="213.9" cy="149.5" r="1.9" style="--sx:-93.2px;--sy:-11.1px;--d:0.22s;--t:2.02s;--r:32"/>
+<circle class="d" cx="218.5" cy="149.5" r="1.9" style="--sx:-107.5px;--sy:-107.0px;--d:0.24s;--t:1.05s;--r:32"/>
+<circle class="d" cx="223.1" cy="149.5" r="1.9" style="--sx:-67.0px;--sy:-108.5px;--d:0.18s;--t:1.11s;--r:32"/>
+<circle class="d" cx="227.7" cy="149.5" r="1.9" style="--sx:-51.2px;--sy:-74.1px;--d:0.27s;--t:0.72s;--r:32"/>
+<circle class="d" cx="232.3" cy="149.5" r="1.9" style="--sx:-106.4px;--sy:-118.6px;--d:0.22s;--t:0.37s;--r:32"/>
+<circle class="d" cx="236.9" cy="149.5" r="1.9" style="--sx:-89.0px;--sy:-2.6px;--d:0.73s;--t:0.39s;--r:32"/>
+<circle class="d" cx="241.5" cy="149.5" r="1.8" style="--sx:-110.7px;--sy:-17.6px;--d:1.37s;--t:1.75s;--r:32"/>
+<circle class="d" cx="39.1" cy="154.1" r="1.8" style="--sx:171.1px;--sy:-6.1px;--d:0.14s;--t:0.92s;--r:33"/>
+<circle class="d" cx="43.7" cy="154.1" r="1.6" style="--sx:174.5px;--sy:-60.1px;--d:1.03s;--t:1.04s;--r:33"/>
+<circle class="d" cx="209.3" cy="154.1" r="1.9" style="--sx:-40.9px;--sy:7.4px;--d:0.15s;--t:0.5s;--r:33"/>
+<circle class="d" cx="213.9" cy="154.1" r="1.9" style="--sx:-78.0px;--sy:-43.4px;--d:0.56s;--t:1.9s;--r:33"/>
+<circle class="d" cx="218.5" cy="154.1" r="1.9" style="--sx:-91.0px;--sy:-106.0px;--d:0.89s;--t:1.11s;--r:33"/>
+<circle class="d" cx="223.1" cy="154.1" r="1.9" style="--sx:-36.8px;--sy:-4.6px;--d:0.57s;--t:1.78s;--r:33"/>
+<circle class="d" cx="227.7" cy="154.1" r="1.9" style="--sx:-36.6px;--sy:-81.6px;--d:0.8s;--t:1.8s;--r:33"/>
+<circle class="d" cx="232.3" cy="154.1" r="1.9" style="--sx:-118.7px;--sy:-34.7px;--d:1.01s;--t:2.11s;--r:33"/>
+<circle class="d" cx="236.9" cy="154.1" r="1.9" style="--sx:-79.6px;--sy:-119.1px;--d:1.19s;--t:1.63s;--r:33"/>
+<circle class="d" cx="241.5" cy="154.1" r="1.9" style="--sx:-128.3px;--sy:-94.8px;--d:0.44s;--t:1.51s;--r:33"/>
+<circle class="d" cx="246.1" cy="154.1" r="1.6" style="--sx:-56.6px;--sy:-23.0px;--d:1.1s;--t:1.71s;--r:33"/>
+<circle class="d" cx="34.5" cy="158.7" r="1.7" style="--sx:85.2px;--sy:-86.6px;--d:0.59s;--t:1.09s;--r:34"/>
+<circle class="d" cx="39.1" cy="158.7" r="1.5" style="--sx:71.1px;--sy:-92.9px;--d:0.95s;--t:2.23s;--r:34"/>
+<circle class="d" cx="209.3" cy="158.7" r="1.5" style="--sx:-35.7px;--sy:1.6px;--d:1.09s;--t:0.93s;--r:34"/>
+<circle class="d" cx="213.9" cy="158.7" r="1.9" style="--sx:-145.5px;--sy:-52.5px;--d:0.05s;--t:1.3s;--r:34"/>
+<circle class="d" cx="218.5" cy="158.7" r="1.9" style="--sx:-33.7px;--sy:2.4px;--d:1.32s;--t:1.25s;--r:34"/>
+<circle class="d" cx="223.1" cy="158.7" r="1.9" style="--sx:-27.1px;--sy:-21.5px;--d:0.76s;--t:1.72s;--r:34"/>
+<circle class="d" cx="227.7" cy="158.7" r="1.9" style="--sx:-144.3px;--sy:-62.4px;--d:1.16s;--t:1.25s;--r:34"/>
+<circle class="d" cx="232.3" cy="158.7" r="1.9" style="--sx:-151.0px;--sy:-15.9px;--d:0.29s;--t:1.64s;--r:34"/>
+<circle class="d" cx="236.9" cy="158.7" r="1.9" style="--sx:-144.2px;--sy:-13.8px;--d:0.17s;--t:2.36s;--r:34"/>
+<circle class="d" cx="241.5" cy="158.7" r="1.9" style="--sx:-106.0px;--sy:-42.5px;--d:0.38s;--t:0.96s;--r:34"/>
+<circle class="d" cx="246.1" cy="158.7" r="1.9" style="--sx:-47.3px;--sy:-53.2px;--d:0.59s;--t:1.68s;--r:34"/>
+<circle class="d" cx="29.9" cy="163.3" r="1.5" style="--sx:92.6px;--sy:-29.1px;--d:0.31s;--t:1.78s;--r:35"/>
+<circle class="d" cx="34.5" cy="163.3" r="1.5" style="--sx:166.7px;--sy:-83.5px;--d:0.31s;--t:1.92s;--r:35"/>
+<circle class="d" cx="213.9" cy="163.3" r="1.8" style="--sx:-95.4px;--sy:-39.0px;--d:0.18s;--t:1.86s;--r:35"/>
+<circle class="d" cx="218.5" cy="163.3" r="1.9" style="--sx:-48.0px;--sy:-121.4px;--d:0.66s;--t:1.35s;--r:35"/>
+<circle class="d" cx="223.1" cy="163.3" r="1.9" style="--sx:-64.1px;--sy:15.5px;--d:0.49s;--t:1.53s;--r:35"/>
+<circle class="d" cx="227.7" cy="163.3" r="1.9" style="--sx:-50.3px;--sy:-127.7px;--d:0.66s;--t:0.71s;--r:35"/>
+<circle class="d" cx="232.3" cy="163.3" r="1.9" style="--sx:-112.1px;--sy:-70.5px;--d:1.17s;--t:0.85s;--r:35"/>
+<circle class="d" cx="236.9" cy="163.3" r="1.9" style="--sx:-65.2px;--sy:-95.5px;--d:0.53s;--t:0.61s;--r:35"/>
+<circle class="d" cx="241.5" cy="163.3" r="1.9" style="--sx:-125.1px;--sy:-46.7px;--d:0.0s;--t:1.73s;--r:35"/>
+<circle class="d" cx="246.1" cy="163.3" r="1.9" style="--sx:-106.6px;--sy:-23.3px;--d:0.42s;--t:1.15s;--r:35"/>
+<circle class="d" cx="250.7" cy="163.3" r="1.9" style="--sx:-161.0px;--sy:-34.4px;--d:0.92s;--t:0.87s;--r:35"/>
+<circle class="d" cx="29.9" cy="167.9" r="1.5" style="--sx:184.0px;--sy:-98.7px;--d:0.08s;--t:1.99s;--r:36"/>
+<circle class="d" cx="218.5" cy="167.9" r="1.9" style="--sx:-12.5px;--sy:-106.2px;--d:0.2s;--t:2.0s;--r:36"/>
+<circle class="d" cx="223.1" cy="167.9" r="1.9" style="--sx:-82.5px;--sy:-74.0px;--d:0.02s;--t:2.28s;--r:36"/>
+<circle class="d" cx="227.7" cy="167.9" r="1.9" style="--sx:-102.8px;--sy:-99.9px;--d:0.14s;--t:0.34s;--r:36"/>
+<circle class="d" cx="232.3" cy="167.9" r="1.9" style="--sx:-77.9px;--sy:3.4px;--d:0.49s;--t:0.37s;--r:36"/>
+<circle class="d" cx="236.9" cy="167.9" r="1.9" style="--sx:-31.1px;--sy:-107.1px;--d:0.24s;--t:2.14s;--r:36"/>
+<circle class="d" cx="241.5" cy="167.9" r="1.9" style="--sx:-149.2px;--sy:-111.2px;--d:0.94s;--t:2.15s;--r:36"/>
+<circle class="d" cx="246.1" cy="167.9" r="1.9" style="--sx:-81.5px;--sy:-137.9px;--d:0.28s;--t:1.66s;--r:36"/>
+<circle class="d" cx="250.7" cy="167.9" r="1.9" style="--sx:-171.1px;--sy:-79.9px;--d:0.61s;--t:2.12s;--r:36"/>
+<circle class="d" cx="255.3" cy="167.9" r="1.7" style="--sx:-146.8px;--sy:-80.6px;--d:0.33s;--t:0.33s;--r:36"/>
+<circle class="d" cx="223.1" cy="172.5" r="1.9" style="--sx:-95.2px;--sy:-70.5px;--d:0.65s;--t:0.35s;--r:37"/>
+<circle class="d" cx="227.7" cy="172.5" r="1.9" style="--sx:-136.9px;--sy:-68.2px;--d:0.76s;--t:2.07s;--r:37"/>
+<circle class="d" cx="232.3" cy="172.5" r="1.9" style="--sx:-11.8px;--sy:-68.3px;--d:0.66s;--t:1.35s;--r:37"/>
+<circle class="d" cx="236.9" cy="172.5" r="1.9" style="--sx:-126.9px;--sy:-134.5px;--d:0.52s;--t:1.01s;--r:37"/>
+<circle class="d" cx="241.5" cy="172.5" r="1.9" style="--sx:-73.0px;--sy:-76.7px;--d:0.89s;--t:1.53s;--r:37"/>
+<circle class="d" cx="246.1" cy="172.5" r="1.9" style="--sx:-37.4px;--sy:-60.2px;--d:0.96s;--t:2.24s;--r:37"/>
+<circle class="d" cx="250.7" cy="172.5" r="1.9" style="--sx:-141.9px;--sy:-1.9px;--d:0.71s;--t:1.16s;--r:37"/>
+<circle class="d" cx="255.3" cy="172.5" r="1.9" style="--sx:-96.3px;--sy:-80.1px;--d:1.01s;--t:1.5s;--r:37"/>
+<circle class="d" cx="227.7" cy="177.1" r="1.6" style="--sx:-119.7px;--sy:-12.9px;--d:0.51s;--t:1.14s;--r:38"/>
+<circle class="d" cx="232.3" cy="177.1" r="1.9" style="--sx:-154.4px;--sy:-87.1px;--d:0.3s;--t:1.04s;--r:38"/>
+<circle class="d" cx="236.9" cy="177.1" r="1.9" style="--sx:-142.3px;--sy:-48.0px;--d:1.16s;--t:0.7s;--r:38"/>
+<circle class="d" cx="241.5" cy="177.1" r="1.9" style="--sx:-70.5px;--sy:-120.8px;--d:0.71s;--t:0.65s;--r:38"/>
+<circle class="d" cx="246.1" cy="177.1" r="1.9" style="--sx:-177.8px;--sy:-79.1px;--d:0.92s;--t:1.9s;--r:38"/>
+<circle class="d" cx="250.7" cy="177.1" r="1.9" style="--sx:-125.4px;--sy:-36.5px;--d:0.42s;--t:1.41s;--r:38"/>
+<circle class="d" cx="255.3" cy="177.1" r="1.9" style="--sx:-155.0px;--sy:-129.0px;--d:0.06s;--t:1.73s;--r:38"/>
+<circle class="d" cx="259.9" cy="177.1" r="1.9" style="--sx:-68.2px;--sy:-114.8px;--d:0.07s;--t:0.72s;--r:38"/>
+<circle class="d" cx="241.5" cy="181.7" r="1.7" style="--sx:-59.5px;--sy:-79.1px;--d:1.29s;--t:1.46s;--r:39"/>
+<circle class="d" cx="246.1" cy="181.7" r="1.8" style="--sx:-137.7px;--sy:-140.0px;--d:1.27s;--t:1.47s;--r:39"/>
+<circle class="d" cx="250.7" cy="181.7" r="1.9" style="--sx:-150.6px;--sy:-122.9px;--d:0.97s;--t:1.43s;--r:39"/>
+<circle class="d" cx="255.3" cy="181.7" r="1.9" style="--sx:-123.6px;--sy:-114.0px;--d:0.93s;--t:1.1s;--r:39"/>
+<circle class="d" cx="259.9" cy="181.7" r="1.9" style="--sx:-110.7px;--sy:-105.9px;--d:0.25s;--t:0.09s;--r:39"/>
+<circle class="d" cx="264.5" cy="181.7" r="1.8" style="--sx:-105.6px;--sy:-156.1px;--d:0.92s;--t:0.89s;--r:39"/>
+</svg>
+<div class="stg" aria-hidden="true"><span class="st" style="--k:0;color:#c9d3e6">ARIA · VEILLE</span><span class="st" style="--k:1;color:#38e1ff">ARIA · ÉCOUTE</span><span class="st" style="--k:2;color:#a678ff">ARIA · RÉFLEXION</span><span class="st" style="--k:3;color:#ffb938">ARIA · PAROLE</span><span class="st" style="--k:4;color:#4aa3ff">ARIA · ACTION</span><span class="st" style="--k:5;color:#ff8a2b">ARIA · CONFIRMATION</span></div>
+</div>
+<p style="font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent)">Assistant vocal · IA</p>
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: 36px; letter-spacing: -0.01em">Aria</h3>
+<p style="color: #B4B8BE; text-wrap: pretty">Assistant vocal personnel que j'ai créé. Je lui parle, il s'occupe du reste : prospection, recherche, suivi de mes journées, montage vidéo, et même mon CV et mon profil LinkedIn.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<p style="font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #A9ADB4">Ce que ça démontre</p>
+<ul style="display: flex; flex-direction: column; gap: 12px; color: #DAD8D2">
+<li>Je sais créer un outil de A à Z, pas seulement l'utiliser</li>
+<li>J'automatise les tâches répétitives de la vente</li>
+<li>Je prévois des garde-fous : rien n'est envoyé ni publié sans mon accord</li>
+</ul>
+
+</div>
+<div style="grid-column:1/-1;display:flex;flex-direction:column;gap:28px;margin-top:8px">
+<p style="font-size:14px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#A9ADB4">Ce qu'elle fait pour moi</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:28px">
+<div style="display:flex;flex-direction:column;gap:12px;padding-top:16px;border-top:1px solid #2A2F36"><h4 style="margin:0;font-family:'Space Grotesk',Inter,sans-serif;font-weight:600;font-size:18px;color:var(--accent)">Prospection &amp; business</h4><ul style="display:flex;flex-direction:column;gap:10px;color:#B4B8BE;font-size:16px"><li><b style="font-weight:600;color:#F1EFE9">Prospection locale</b> — trouve des commerces sans site internet et prépare une maquette et un brouillon de mail</li><li><b style="font-weight:600;color:#F1EFE9">Aria associée</b> — prépare mes dossiers de prospection et suit les relances</li><li><b style="font-weight:600;color:#F1EFE9">Analyse de concurrents</b> — analyse le site d'un concurrent</li><li><b style="font-weight:600;color:#F1EFE9">Test de site</b> — teste un site et signale ce qui ne va pas</li><li><b style="font-weight:600;color:#F1EFE9">Hub d'applications</b> — relie Aria à mes autres outils</li></ul></div>
+<div style="display:flex;flex-direction:column;gap:12px;padding-top:16px;border-top:1px solid #2A2F36"><h4 style="margin:0;font-family:'Space Grotesk',Inter,sans-serif;font-weight:600;font-size:18px;color:var(--accent)">Savoir &amp; suivi</h4><ul style="display:flex;flex-direction:column;gap:10px;color:#B4B8BE;font-size:16px"><li><b style="font-weight:600;color:#F1EFE9">Recherche approfondie</b> — fait le tour d'un sujet et en tire une synthèse</li><li><b style="font-weight:600;color:#F1EFE9">Tableau de bord du matin</b> — ce qui est urgent aujourd'hui</li><li><b style="font-weight:600;color:#F1EFE9">Bilan du soir</b> — trois priorités pour le lendemain</li><li><b style="font-weight:600;color:#F1EFE9">Second cerveau</b> — range et retrouve mes documents</li><li><b style="font-weight:600;color:#F1EFE9">Coach d'apprentissage</b> — mon programme de formation sur 8 semaines</li></ul></div>
+<div style="display:flex;flex-direction:column;gap:12px;padding-top:16px;border-top:1px solid #2A2F36"><h4 style="margin:0;font-family:'Space Grotesk',Inter,sans-serif;font-weight:600;font-size:18px;color:var(--accent)">Création</h4><ul style="display:flex;flex-direction:column;gap:10px;color:#B4B8BE;font-size:16px"><li><b style="font-weight:600;color:#F1EFE9">Montage à la consigne</b> — monte mes vidéos dans le style demandé</li><li><b style="font-weight:600;color:#F1EFE9">Moteur de motion design</b> — voir ci-dessous</li><li><b style="font-weight:600;color:#F1EFE9">Atelier jeu</b> — aide à améliorer un jeu</li></ul></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:14px;padding:28px;background:#0E1013;border:1px solid #2A2F36;border-radius:8px">
+<p style="font-size:14px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--accent)">Montage vidéo &amp; motion design</p>
+<h4 style="margin:0;font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:26px;line-height:1.15">Je monte aussi mes vidéos, sans logiciel payant.</h4>
+<p style="color:#B4B8BE;text-wrap:pretty">J'ai donné à Aria un atelier de montage : elle anime les textes, ajoute des effets lumineux, des transitions et de la profondeur, et cale le rythme sur la musique. Résultat : une vidéo de présentation d'environ 26 secondes qui montre les écrans d'Aria.</p>
+<p style="color:#B4B8BE;text-wrap:pretty">Rien n'est publié automatiquement : la vidéo sort en fichier, et c'est moi qui décide.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;padding:28px;background:#0E1013;border:1px solid #2A2F36;border-radius:8px">
+<p style="font-size:14px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--accent)">Pourquoi je lui fais confiance</p>
+<ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px 28px;color:#DAD8D2;font-size:16px">
+<li>Elle prépare, mais n'envoie et ne publie jamais sans mon accord.</li>
+<li>Chaque fonction est testée.</li>
+<li>Elle fonctionne sur mon ordinateur.</li>
+</ul>
+</div>
+</div>
+</article>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 24px">
+
+<article class="card reveal-l" style="display: flex; flex-direction: column; gap: 16px; padding: 36px; background: #161A1F; border-radius: 8px">
+<p style="font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent)">Offre de services · En construction</p>
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: 28px">Aria Business</h3>
+<p style="color: #B4B8BE; text-wrap: pretty">Un service d'IA pour aider les entreprises à mieux piloter leur activité commerciale. Le projet avance, les détails viendront.</p>
+</article>
+
+<article class="card reveal-r" style="display: flex; flex-direction: column; gap: 16px; padding: 36px; background: #161A1F; border-radius: 8px">
+<p style="font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent)">Communauté · Bots</p>
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: 28px">La Maison</h3>
+<p style="color: #B4B8BE; text-wrap: pretty">Serveur Discord que j'ai créé en novembre 2026 : salons à thème, bots, et une Activité maison baptisée « Discolife ».</p>
+</article>
+
+</div>
+</div>
+</section>
+
+<section id="postes" style="max-width: 1120px; margin: 0 auto; padding: 112px 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 56px">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 14px">
+<p class="label" style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent)">03 — Mes casquettes</p>
+<h2 style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: clamp(34px, 5vw, 56px); line-height: 1.05; letter-spacing: -0.02em">Plusieurs casquettes, un même sens du résultat.</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 24px">
+
+<article class="card reveal-l" style="display: flex; flex-direction: column; gap: 14px; padding: 32px; background: #161A1F; border-radius: 8px">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.2">Commercial B2B</h3>
+<p style="color: #B4B8BE; text-wrap: pretty">Cinq ans de vente : portefeuille clients, analyse des besoins, atteinte des objectifs, suivi sur Salesforce.</p>
+</article>
+
+<article class="card reveal" style="display: flex; flex-direction: column; gap: 14px; padding: 32px; background: #161A1F; border-radius: 8px">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.2">Manager</h3>
+<p style="color: #B4B8BE; text-wrap: pretty">Une équipe de 13 personnes et une activité à 260 000 € de chiffre d'affaires mensuel.</p>
+</article>
+
+<article class="card reveal-r" style="display: flex; flex-direction: column; gap: 14px; padding: 32px; background: #161A1F; border-radius: 8px">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.2">Chef de projet</h3>
+<p style="color: #B4B8BE; text-wrap: pretty">Une expérience chez ProSwissEnergy, et mes propres projets menés de l'idée au résultat.</p>
+</article>
+
+<article class="card reveal-l" style="display: flex; flex-direction: column; gap: 14px; padding: 32px; background: #161A1F; border-radius: 8px">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.2">Marketing digital &amp; e-commerce</h3>
+<p style="color: #B4B8BE; text-wrap: pretty">Stratégie réseaux sociaux, community management, analyse d'audience et relation client digitale.</p>
+</article>
+
+<article class="card reveal" style="display: flex; flex-direction: column; gap: 14px; padding: 32px; background: #161A1F; border-radius: 8px">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.2">Créateur de contenu &amp; vidéo</h3>
+<p style="color: #B4B8BE; text-wrap: pretty">Montage sur CapCut, motion design et création de contenu.</p>
+</article>
+
+<article class="card reveal-r" style="display: flex; flex-direction: column; gap: 14px; padding: 32px; background: #161A1F; border-radius: 8px">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.2">IA &amp; automatisation</h3>
+<p style="color: #B4B8BE; text-wrap: pretty">Python, assistants et agents IA, bots Discord : je crée des outils comme Aria.</p>
+</article>
+
+</div>
+</section>
+
+<section id="competences" style="background: #12151A; border-top: 1px solid #2A2F36; border-bottom: 1px solid #2A2F36">
+<div style="max-width: 1120px; margin: 0 auto; padding: 112px 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 56px">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 14px">
+<p class="label" style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent)">04 — Compétences</p>
+<h2 style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: clamp(34px, 5vw, 56px); line-height: 1.05; letter-spacing: -0.02em">Ce que je maîtrise.</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 40px">
+
+<div class="reveal" style="display: flex; flex-direction: column; gap: 16px; padding-top: 20px; border-top: 2px solid var(--accent)">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 20px">Vente</h3>
+<ul style="display: flex; flex-direction: column; gap: 8px; color: #B4B8BE">
+<li>Vente B2B et gestion de portefeuille</li>
+<li>Analyse des besoins clients</li>
+<li>Management d'équipe</li>
+</ul>
+</div>
+
+<div class="reveal" style="display: flex; flex-direction: column; gap: 16px; padding-top: 20px; border-top: 2px solid var(--accent)">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 20px">Outils &amp; données</h3>
+<ul style="display: flex; flex-direction: column; gap: 8px; color: #B4B8BE">
+<li>CRM Salesforce</li>
+<li>Excel avancé : TCD, reporting</li>
+<li>Outils d'analytics</li>
+</ul>
+</div>
+
+<div class="reveal" style="display: flex; flex-direction: column; gap: 16px; padding-top: 20px; border-top: 2px solid var(--accent)">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 20px">IA &amp; automatisation</h3>
+<ul style="display: flex; flex-direction: column; gap: 8px; color: #B4B8BE">
+<li>Python</li>
+<li>Assistants et agents IA</li>
+<li>Automatisation de tâches commerciales</li>
+<li>Bots Discord</li>
+</ul>
+</div>
+
+<div class="reveal" style="display: flex; flex-direction: column; gap: 16px; padding-top: 20px; border-top: 2px solid var(--accent)">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 20px">Marketing &amp; contenu</h3>
+<ul style="display: flex; flex-direction: column; gap: 8px; color: #B4B8BE">
+<li>Marketing digital, e-commerce</li>
+<li>Création de contenu, montage CapCut</li>
+<li>Connaissances automobiles</li>
+</ul>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="formation" style="max-width: 1120px; margin: 0 auto; padding: 112px 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 48px">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 14px">
+<p class="label" style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent)">05 — Formation</p>
+<h2 style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: clamp(34px, 5vw, 56px); line-height: 1.05; letter-spacing: -0.02em">Parcours scolaire.</h2>
+</div>
+<div style="display: flex; flex-direction: column">
+<div class="reveal-l" style="display: flex; flex-direction: column; gap: 2px; padding: 28px 0; border-top: 1px solid #2A2F36">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 24px">Bachelor Responsable du Développement Commercial</h3>
+<p style="color: #A9ADB4">Prisma Academy · en cours</p>
+</div>
+<div class="reveal-r" style="display: flex; flex-direction: column; gap: 2px; padding: 28px 0; border-top: 1px solid #2A2F36">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 24px">BTS Négociation et Digitalisation de la Relation Client</h3>
+<p style="color: #A9ADB4">BTS NDRC</p>
+</div>
+<div class="reveal-l" style="display: flex; flex-direction: column; gap: 2px; padding: 28px 0; border-top: 1px solid #2A2F36; border-bottom: 1px solid #2A2F36">
+<h3 style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 600; font-size: 24px">Parcours STI2D</h3>
+<p style="color: #A9ADB4">AutoCAD, lecture de plans</p>
+</div>
+</div>
+</section>
+
+<footer style="background: var(--accent); color: #0E1013">
+<div style="max-width: 1120px; margin: 0 auto; padding: 96px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 10px; max-width: 640px">
+<p style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: clamp(34px, 6vw, 64px); line-height: 1.02; letter-spacing: -0.02em; text-wrap: balance">Parlons de votre développement commercial.</p>
+<p style="font-weight: 500">Warren Molongo</p>
+</div>
+<a href="https://www.linkedin.com/in/warren-molongo" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 34px; background: #0E1013; color: #F1EFE9; font-weight: 600; text-decoration: none; border-radius: 6px">Me contacter sur LinkedIn</a>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
